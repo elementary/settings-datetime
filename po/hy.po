@@ -8,3188 +8,3192 @@ msgstr ""
 "Project-Id-Version: switchboard-plug-power\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-06-02 04:57+0000\n"
-"PO-Revision-Date: 2014-12-14 13:41+0000\n"
-"Last-Translator: Corentin Noël <corentin@elementaryos.org>\n"
-"Language-Team: Armenian <hy@li.org>\n"
+"PO-Revision-Date: 2026-12-01 19:06+0000\n"
+"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
+"Language-Team: Armenian <https://l10n.elementaryos.org/projects/settings/"
+"datetime/hy/>\n"
 "Language: hy\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.5\n"
 "X-Launchpad-Export-Date: 2017-01-12 06:03+0000\n"
-"X-Generator: Launchpad (build 18302)\n"
 
 #: src/MainView.vala:34 src/MainView.vala:98 src/Plug.vala:32
 msgid "Date & Time"
-msgstr ""
+msgstr "Ամսաթիվ և ժամ"
 
 #: src/MainView.vala:43
 msgid "Appearance"
-msgstr ""
+msgstr "Արտաքին տեսք"
 
 #: src/MainView.vala:45
 msgid "Time format:"
-msgstr ""
+msgstr "Ժամի ձևաչափ՝"
 
 #: src/MainView.vala:49
 msgid "AM/PM"
-msgstr ""
+msgstr "AM/PM"
 
 #: src/MainView.vala:51
 msgid "24-hour"
-msgstr ""
+msgstr "24-ժամյա"
 
 #: src/MainView.vala:59 src/Plug.vala:70
 msgid "Time Zone"
-msgstr ""
+msgstr "Ժամային գոտի"
 
 #: src/MainView.vala:67
 msgid "Based on location"
-msgstr ""
+msgstr "Ըստ տեղադրության"
 
 #: src/MainView.vala:71
 msgid "Automatically updates the time zone when activated"
-msgstr ""
+msgstr "Միացված լինելիս ավտոմատ թարմացնում է ժամային գոտին"
 
 #: src/MainView.vala:100
 msgid "Set automatically"
-msgstr ""
+msgstr "Սահմանել ավտոմատ"
 
 #: src/MainView.vala:123 src/Plug.vala:72
 msgid "Show Week Numbers"
-msgstr ""
+msgstr "Ցուցադրել շաբաթների համարները"
 
 #: src/MainView.vala:126
 msgid "e.g. in Calendar and the Date &amp; Time Panel indicator"
-msgstr ""
+msgstr "օրինակ՝ Օրացույցում և վահանակի «Ամսաթիվ և ժամ» ինդիկատորում"
 
 #: src/MainView.vala:133
 msgid "Show in Panel:"
-msgstr ""
+msgstr "Ցուցադրել վահանակում՝"
 
 #: src/MainView.vala:137
 msgid "Date"
-msgstr ""
+msgstr "Ամսաթիվ"
 
 #: src/MainView.vala:138
 msgid "Day of the week"
-msgstr ""
+msgstr "Շաբաթվա օր"
 
 #: src/MainView.vala:139
 msgid "Seconds"
-msgstr ""
+msgstr "Վայրկյաններ"
 
 #: src/Plug.vala:33
 msgid "Configure date, time, and select time zone"
-msgstr ""
+msgstr "Կարգավորեք ամսաթիվն ու ժամը, նաև ընտրեք ժամային գոտին"
 
 #: src/Plug.vala:69
 msgid "Time Format"
-msgstr ""
+msgstr "Ժամի ձևաչափ"
 
 #: src/Plug.vala:71
 msgid "Network Time"
-msgstr ""
+msgstr "Ցանցային ժամ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:3
 msgid "Europe/Andorra"
-msgstr ""
+msgstr "Եվրոպա/Անդորրա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:5
 msgid "Asia/Dubai"
-msgstr ""
+msgstr "Ասիա/Դուբայ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:7
 msgid "Asia/Kabul"
-msgstr ""
+msgstr "Ասիա/Քաբուլ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:9
 msgid "America/Antigua"
-msgstr ""
+msgstr "Ամերիկա/Անտիգուա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:11
 msgid "America/Anguilla"
-msgstr ""
+msgstr "Ամերիկա/Անգուիլա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:13
 msgid "Europe/Tirane"
-msgstr ""
+msgstr "Եվրոպա/Տիրանա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:15
 msgid "Asia/Yerevan"
-msgstr ""
+msgstr "Ասիա/Երևան"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:17
 msgid "Africa/Luanda"
-msgstr ""
+msgstr "Աֆրիկա/Լուանդա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:19
 msgid "Antarctica/McMurdo"
-msgstr ""
+msgstr "Անտարկտիկա/Մակ-Մերդո"
 
 #. /Translators: Comment for Timezone Antarctica/McMurdo
 #: src/Translations.vala:21
 msgid "New Zealand time - McMurdo, South Pole"
-msgstr ""
+msgstr "Նոր Զելանդիայի ժամանակ - Մակ-Մերդո, Հարավային բևեռ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:23
 msgid "Antarctica/Casey"
-msgstr ""
+msgstr "Անտարկտիկա/Քեյսի"
 
 #. /Translators: Comment for Timezone Antarctica/Casey
 #: src/Translations.vala:25
 msgid "Casey"
-msgstr ""
+msgstr "Քեյսի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:27
 msgid "Antarctica/Davis"
-msgstr ""
+msgstr "Անտարկտիկա/Դեյվիս"
 
 #. /Translators: Comment for Timezone Antarctica/Davis
 #: src/Translations.vala:29
 msgid "Davis"
-msgstr ""
+msgstr "Դեյվիս"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:31
 msgid "Antarctica/DumontDUrville"
-msgstr ""
+msgstr "Անտարկտիկա/Դյումոն_դ’Յուրվիլ"
 
 #. /Translators: Comment for Timezone Antarctica/DumontDUrville
 #: src/Translations.vala:33
 msgid "Dumont-d'Urville"
-msgstr ""
+msgstr "Դյումոն դ’Յուրվիլ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:35
 msgid "Antarctica/Mawson"
-msgstr ""
+msgstr "Անտարկտիկա/Մոուսոն"
 
 #. /Translators: Comment for Timezone Antarctica/Mawson
 #: src/Translations.vala:37
 msgid "Mawson"
-msgstr ""
+msgstr "Մոուսոն"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:39
 msgid "Antarctica/Palmer"
-msgstr ""
+msgstr "Անտարկտիկա/Պալմեր"
 
 #. /Translators: Comment for Timezone Antarctica/Palmer
 #: src/Translations.vala:41
 msgid "Palmer"
-msgstr ""
+msgstr "Պալմեր"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:43
 msgid "Antarctica/Rothera"
-msgstr ""
+msgstr "Անտարկտիկա/Ռոտերա"
 
 #. /Translators: Comment for Timezone Antarctica/Rothera
 #: src/Translations.vala:45
 msgid "Rothera"
-msgstr ""
+msgstr "Ռոտերա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:47
 msgid "Antarctica/Syowa"
-msgstr ""
+msgstr "Անտարկտիկա/Սյովա"
 
 #. /Translators: Comment for Timezone Antarctica/Syowa
 #: src/Translations.vala:49
 msgid "Syowa"
-msgstr ""
+msgstr "Սյովա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:51
 msgid "Antarctica/Troll"
-msgstr ""
+msgstr "Անտարկտիկա/Տրոլլ"
 
 #. /Translators: Comment for Timezone Antarctica/Troll
 #: src/Translations.vala:53
 msgid "Troll"
-msgstr ""
+msgstr "Տրոլլ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:55
 msgid "Antarctica/Vostok"
-msgstr ""
+msgstr "Անտարկտիկա/Վոստոկ"
 
 #. /Translators: Comment for Timezone Antarctica/Vostok
 #: src/Translations.vala:57
 msgid "Vostok"
-msgstr ""
+msgstr "Վոստոկ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:59
 msgid "America/Argentina/Buenos_Aires"
-msgstr ""
+msgstr "Ամերիկա/Արգենտինա/Բուենոս_Այրես"
 
 #. /Translators: Comment for Timezone America/Argentina/Buenos_Aires
 #: src/Translations.vala:61
 msgid "Buenos Aires (BA, CF)"
-msgstr ""
+msgstr "Բուենոս Այրես (BA, CF)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:63
 msgid "America/Argentina/Cordoba"
-msgstr ""
+msgstr "Ամերիկա/Արգենտինա/Կորդովա"
 
 #. /Translators: Comment for Timezone America/Argentina/Cordoba
 #: src/Translations.vala:65
 msgid "Argentina (most areas: CB, CC, CN, ER, FM, MN, SE, SF)"
-msgstr ""
+msgstr "Արգենտինա (տարածքի մեծ մասը՝ CB, CC, CN, ER, FM, MN, SE, SF)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:67
 msgid "America/Argentina/Salta"
-msgstr ""
+msgstr "Ամերիկա/Արգենտինա/Սալտա"
 
 #. /Translators: Comment for Timezone America/Argentina/Salta
 #: src/Translations.vala:69
 msgid "Salta (SA, LP, NQ, RN)"
-msgstr ""
+msgstr "Սալտա (SA, LP, NQ, RN)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:71
 msgid "America/Argentina/Jujuy"
-msgstr ""
+msgstr "Ամերիկա/Արգենտինա/Ժուժույ"
 
 #. /Translators: Comment for Timezone America/Argentina/Jujuy
 #: src/Translations.vala:73
 msgid "Jujuy (JY)"
-msgstr ""
+msgstr "Ժուժույ (JY)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:75
 msgid "America/Argentina/Tucuman"
-msgstr ""
+msgstr "Ամերիկա/Արգենտինա/Տուկուման"
 
 #. /Translators: Comment for Timezone America/Argentina/Tucuman
 #: src/Translations.vala:77
 msgid "Tucuman (TM)"
-msgstr ""
+msgstr "Տուկուման (TM)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:79
 msgid "America/Argentina/Catamarca"
-msgstr ""
+msgstr "Ամերիկա/Արգենտինա/Կատամարկա"
 
 #. /Translators: Comment for Timezone America/Argentina/Catamarca
 #: src/Translations.vala:81
 msgid "Catamarca (CT), Chubut (CH)"
-msgstr ""
+msgstr "Կատամարկա (CT), Չուբուտ (CH)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:83
 msgid "America/Argentina/La_Rioja"
-msgstr ""
+msgstr "Ամերիկա/Արգենտինա/Լա_Ռիոխա"
 
 #. /Translators: Comment for Timezone America/Argentina/La_Rioja
 #: src/Translations.vala:85
 msgid "La Rioja (LR)"
-msgstr ""
+msgstr "Լա Ռիոխա (LR)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:87
 msgid "America/Argentina/San_Juan"
-msgstr ""
+msgstr "Ամերիկա/Արգենտինա/Սան_Խուան"
 
 #. /Translators: Comment for Timezone America/Argentina/San_Juan
 #: src/Translations.vala:89
 msgid "San Juan (SJ)"
-msgstr ""
+msgstr "Սան Խուան (SJ)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:91
 msgid "America/Argentina/Mendoza"
-msgstr ""
+msgstr "Ամերիկա/Արգենտինա/Մենդոսա"
 
 #. /Translators: Comment for Timezone America/Argentina/Mendoza
 #: src/Translations.vala:93
 msgid "Mendoza (MZ)"
-msgstr ""
+msgstr "Մենդոսա (MZ)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:95
 msgid "America/Argentina/San_Luis"
-msgstr ""
+msgstr "Ամերիկա/Արգենտինա/Սան_Լուիս"
 
 #. /Translators: Comment for Timezone America/Argentina/San_Luis
 #: src/Translations.vala:97
 msgid "San Luis (SL)"
-msgstr ""
+msgstr "Սան Լուիս (SL)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:99
 msgid "America/Argentina/Rio_Gallegos"
-msgstr ""
+msgstr "Ամերիկա/Արգենտինա/Ռիո_Գալյեգոս"
 
 #. /Translators: Comment for Timezone America/Argentina/Rio_Gallegos
 #: src/Translations.vala:101
 msgid "Santa Cruz (SC)"
-msgstr ""
+msgstr "Սանտա Կրուս (SC)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:103
 msgid "America/Argentina/Ushuaia"
-msgstr ""
+msgstr "Ամերիկա/Արգենտինա/Ուշուայա"
 
 #. /Translators: Comment for Timezone America/Argentina/Ushuaia
 #: src/Translations.vala:105
 msgid "Tierra del Fuego (TF)"
-msgstr ""
+msgstr "Հրո Երկիր (TF)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:107
 msgid "Pacific/Pago_Pago"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Պագո_Պագո"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:109
 msgid "Europe/Vienna"
-msgstr ""
+msgstr "Եվրոպա/Վիեննա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:111
 msgid "Australia/Lord_Howe"
-msgstr ""
+msgstr "Ավստրալիա/Լորդ_Հաու_կղզի"
 
 #. /Translators: Comment for Timezone Australia/Lord_Howe
 #: src/Translations.vala:113
 msgid "Lord Howe Island"
-msgstr ""
+msgstr "Լորդ Հաու կղզի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:115
 msgid "Antarctica/Macquarie"
-msgstr ""
+msgstr "Անտարկտիկա/Մակկուորի_կղզի"
 
 #. /Translators: Comment for Timezone Antarctica/Macquarie
 #: src/Translations.vala:117
 msgid "Macquarie Island"
-msgstr ""
+msgstr "Մակկուորի կղզի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:119
 msgid "Australia/Hobart"
-msgstr ""
+msgstr "Ավստրալիա/Հոբարտ"
 
 #. /Translators: Comment for Timezone Australia/Hobart
 #: src/Translations.vala:121
 msgid "Tasmania"
-msgstr ""
+msgstr "Տասմանիա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:123
 msgid "Australia/Melbourne"
-msgstr ""
+msgstr "Ավստրալիա/Մելբուրն"
 
 #. /Translators: Comment for Timezone Australia/Melbourne
 #: src/Translations.vala:125
 msgid "Victoria"
-msgstr ""
+msgstr "Վիկտորիա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:127
 msgid "Australia/Sydney"
-msgstr ""
+msgstr "Ավստրալիա/Սիդնեյ"
 
 #. /Translators: Comment for Timezone Australia/Sydney
 #: src/Translations.vala:129
 msgid "New South Wales (most areas)"
-msgstr ""
+msgstr "Նոր Հարավային Ուելս (տարածքի մեծ մասը)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:131
 msgid "Australia/Broken_Hill"
-msgstr ""
+msgstr "Ավստրալիա/Բրոքեն_Հիլ"
 
 #. /Translators: Comment for Timezone Australia/Broken_Hill
 #: src/Translations.vala:133
 msgid "New South Wales (Yancowinna)"
-msgstr ""
+msgstr "Նոր Հարավային Ուելս (Յանկովիննա)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:135
 msgid "Australia/Brisbane"
-msgstr ""
+msgstr "Ավստրալիա/Բրիսբեն"
 
 #. /Translators: Comment for Timezone Australia/Brisbane
 #: src/Translations.vala:137
 msgid "Queensland (most areas)"
-msgstr ""
+msgstr "Քվինսլենդ (տարածքի մեծ մասը)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:139
 msgid "Australia/Lindeman"
-msgstr ""
+msgstr "Ավստրալիա/Լինդեման"
 
 #. /Translators: Comment for Timezone Australia/Lindeman
 #: src/Translations.vala:141
 msgid "Queensland (Whitsunday Islands)"
-msgstr ""
+msgstr "Քվինսլենդ (Ուիթսանդի կղզիներ)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:143
 msgid "Australia/Adelaide"
-msgstr ""
+msgstr "Ավստրալիա/Ադելաիդա"
 
 #. /Translators: Comment for Timezone Australia/Adelaide
 #: src/Translations.vala:145
 msgid "South Australia"
-msgstr ""
+msgstr "Հարավային Ավստրալիա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:147
 msgid "Australia/Darwin"
-msgstr ""
+msgstr "Ավստրալիա/Դարվին"
 
 #. /Translators: Comment for Timezone Australia/Darwin
 #: src/Translations.vala:149
 msgid "Northern Territory"
-msgstr ""
+msgstr "Հյուսիսային տարածք"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:151
 msgid "Australia/Perth"
-msgstr ""
+msgstr "Ավստրալիա/Պերթ"
 
 #. /Translators: Comment for Timezone Australia/Perth
 #: src/Translations.vala:153
 msgid "Western Australia (most areas)"
-msgstr ""
+msgstr "Արևմտյան Ավստրալիա (տարածքի մեծ մասը)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:155
 msgid "Australia/Eucla"
-msgstr ""
+msgstr "Ավստրալիա/Յուկլա"
 
 #. /Translators: Comment for Timezone Australia/Eucla
 #: src/Translations.vala:157
 msgid "Western Australia (Eucla)"
-msgstr ""
+msgstr "Արևմտյան Ավստրալիա (Յուկլա)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:159
 msgid "America/Aruba"
-msgstr ""
+msgstr "Ամերիկա/Արուբա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:161
 msgid "Europe/Mariehamn"
-msgstr ""
+msgstr "Եվրոպա/Մարիեհամն"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:163
 msgid "Asia/Baku"
-msgstr ""
+msgstr "Ասիա/Բաքու"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:165
 msgid "Europe/Sarajevo"
-msgstr ""
+msgstr "Եվրոպա/Սարաևո"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:167
 msgid "America/Barbados"
-msgstr ""
+msgstr "Ամերիկա/Բարբադոս"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:169
 msgid "Asia/Dhaka"
-msgstr ""
+msgstr "Ասիա/Դաքքա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:171
 msgid "Europe/Brussels"
-msgstr ""
+msgstr "Եվրոպա/Բրյուսել"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:173
 msgid "Africa/Ouagadougou"
-msgstr ""
+msgstr "Աֆրիկա/Ուագադուգու"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:175
 msgid "Europe/Sofia"
-msgstr ""
+msgstr "Եվրոպա/Սոֆիա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:177
 msgid "Asia/Bahrain"
-msgstr ""
+msgstr "Ասիա/Բահրեյն"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:179
 msgid "Africa/Bujumbura"
-msgstr ""
+msgstr "Աֆրիկա/Բուժումբուրա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:181
 msgid "Africa/Porto-Novo"
-msgstr ""
+msgstr "Աֆրիկա/Պորտո_Նովո"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:183
 msgid "America/St_Barthelemy"
-msgstr ""
+msgstr "Ամերիկա/Սեն_Բարտելմի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:185
 msgid "Atlantic/Bermuda"
-msgstr ""
+msgstr "Ատլանտյան_օվկիանոս/Բերմուդյան_կղզիներ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:187
 msgid "Asia/Brunei"
-msgstr ""
+msgstr "Ասիա/Բրունեյ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:189
 msgid "America/La_Paz"
-msgstr ""
+msgstr "Ամերիկա/Լա_Պաս"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:191
 msgid "America/Kralendijk"
-msgstr ""
+msgstr "Ամերիկա/Կրալենդեյկ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:193
 msgid "America/Noronha"
-msgstr ""
+msgstr "Ամերիկա/Նորոնյա"
 
 #. /Translators: Comment for Timezone America/Noronha
 #: src/Translations.vala:195
 msgid "Atlantic islands"
-msgstr ""
+msgstr "Ատլանտյան կղզիներ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:197
 msgid "America/Belem"
-msgstr ""
+msgstr "Ամերիկա/Բելեմ"
 
 #. /Translators: Comment for Timezone America/Belem
 #: src/Translations.vala:199
 msgid "Para (east), Amapa"
-msgstr ""
+msgstr "Պարա (արևելք), Ամապա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:201
 msgid "America/Fortaleza"
-msgstr ""
+msgstr "Ամերիկա/Ֆորտալեզա"
 
 #. /Translators: Comment for Timezone America/Fortaleza
 #: src/Translations.vala:203
 msgid "Brazil (northeast: MA, PI, CE, RN, PB)"
-msgstr ""
+msgstr "Բրազիլիա (հյուսիս-արևելք՝ MA, PI, CE, RN, PB)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:205
 msgid "America/Recife"
-msgstr ""
+msgstr "Ամերիկա/Ռեսիֆի"
 
 #. /Translators: Comment for Timezone America/Recife
 #: src/Translations.vala:207
 msgid "Pernambuco"
-msgstr ""
+msgstr "Պեռնամբուկու"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:209
 msgid "America/Araguaina"
-msgstr ""
+msgstr "Ամերիկա/Արագուաինա"
 
 #. /Translators: Comment for Timezone America/Araguaina
 #: src/Translations.vala:211
 msgid "Tocantins"
-msgstr ""
+msgstr "Տոկանտինս"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:213
 msgid "America/Maceio"
-msgstr ""
+msgstr "Ամերիկա/Մասեյո"
 
 #. /Translators: Comment for Timezone America/Maceio
 #: src/Translations.vala:215
 msgid "Alagoas, Sergipe"
-msgstr ""
+msgstr "Ալագոաս, Սերժիպի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:217
 msgid "America/Bahia"
-msgstr ""
+msgstr "Ամերիկա/Բաիյա"
 
 #. /Translators: Comment for Timezone America/Bahia
 #: src/Translations.vala:219
 msgid "Bahia"
-msgstr ""
+msgstr "Բաիյա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:221
 msgid "America/Sao_Paulo"
-msgstr ""
+msgstr "Ամերիկա/Սան_Պաուլու"
 
 #. /Translators: Comment for Timezone America/Sao_Paulo
 #: src/Translations.vala:223
 msgid "Brazil (southeast: GO, DF, MG, ES, RJ, SP, PR, SC, RS)"
-msgstr ""
+msgstr "Բրազիլիա (հարավ-արևելք՝ GO, DF, MG, ES, RJ, SP, PR, SC, RS)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:225
 msgid "America/Campo_Grande"
-msgstr ""
+msgstr "Ամերիկա/Կամպու_Գրանդի"
 
 #. /Translators: Comment for Timezone America/Campo_Grande
 #: src/Translations.vala:227
 msgid "Mato Grosso do Sul"
-msgstr ""
+msgstr "Մատու Գրոսու դու Սուլ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:229
 msgid "America/Cuiaba"
-msgstr ""
+msgstr "Ամերիկա/Կույաբա"
 
 #. /Translators: Comment for Timezone America/Cuiaba
 #: src/Translations.vala:231
 msgid "Mato Grosso"
-msgstr ""
+msgstr "Մատու Գրոսու"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:233
 msgid "America/Santarem"
-msgstr ""
+msgstr "Ամերիկա/Սանտարեմ"
 
 #. /Translators: Comment for Timezone America/Santarem
 #: src/Translations.vala:235
 msgid "Para (west)"
-msgstr ""
+msgstr "Պարա (արևմուտք)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:237
 msgid "America/Porto_Velho"
-msgstr ""
+msgstr "Ամերիկա/Պորտու_Վելյու"
 
 #. /Translators: Comment for Timezone America/Porto_Velho
 #: src/Translations.vala:239
 msgid "Rondonia"
-msgstr ""
+msgstr "Ռոնդոնիա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:241
 msgid "America/Boa_Vista"
-msgstr ""
+msgstr "Ամերիկա/Բոա_Վիստա"
 
 #. /Translators: Comment for Timezone America/Boa_Vista
 #: src/Translations.vala:243
 msgid "Roraima"
-msgstr ""
+msgstr "Ռորայմա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:245
 msgid "America/Manaus"
-msgstr ""
+msgstr "Ամերիկա/Մանաուս"
 
 #. /Translators: Comment for Timezone America/Manaus
 #: src/Translations.vala:247
 msgid "Amazonas (east)"
-msgstr ""
+msgstr "Ամազոնաս (արևելք)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:249
 msgid "America/Eirunepe"
-msgstr ""
+msgstr "Ամերիկա/Էյրունեպե"
 
 #. /Translators: Comment for Timezone America/Eirunepe
 #: src/Translations.vala:251
 msgid "Amazonas (west)"
-msgstr ""
+msgstr "Ամազոնաս (արևմուտք)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:253
 msgid "America/Rio_Branco"
-msgstr ""
+msgstr "Ամերիկա/Ռիու_Բրանկու"
 
 #. /Translators: Comment for Timezone America/Rio_Branco
 #: src/Translations.vala:255
 msgid "Acre"
-msgstr ""
+msgstr "Ակրի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:257
 msgid "America/Nassau"
-msgstr ""
+msgstr "Ամերիկա/Նասաու"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:259
 msgid "Asia/Thimphu"
-msgstr ""
+msgstr "Ասիա/Թիմփհու"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:261
 msgid "Africa/Gaborone"
-msgstr ""
+msgstr "Աֆրիկա/Գաբորոնե"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:263
 msgid "Europe/Minsk"
-msgstr ""
+msgstr "Եվրոպա/Մինսկ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:265
 msgid "America/Belize"
-msgstr ""
+msgstr "Ամերիկա/Բելիզ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:267
 msgid "America/St_Johns"
-msgstr ""
+msgstr "Ամերիկա/Սենթ_Ջոնս"
 
 #. /Translators: Comment for Timezone America/St_Johns
 #: src/Translations.vala:269
 msgid "Newfoundland, Labrador (SE)"
-msgstr ""
+msgstr "Նյուֆաունդլենդ, Լաբրադոր (հարավ-արևելք)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:271
 msgid "America/Halifax"
-msgstr ""
+msgstr "Ամերիկա/Հալիֆաքս"
 
 #. /Translators: Comment for Timezone America/Halifax
 #: src/Translations.vala:273
 msgid "Atlantic - NS (most areas), PE"
-msgstr ""
+msgstr "Ատլանտյան - NS (տարածքի մեծ մասը), PE"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:275
 msgid "America/Glace_Bay"
-msgstr ""
+msgstr "Ամերիկա/Գլեյս_Բեյ"
 
 #. /Translators: Comment for Timezone America/Glace_Bay
 #: src/Translations.vala:277
 msgid "Atlantic - NS (Cape Breton)"
-msgstr ""
+msgstr "Ատլանտյան - NS (Քեյփ Բրետոն)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:279
 msgid "America/Moncton"
-msgstr ""
+msgstr "Ամերիկա/Մոնկտոն"
 
 #. /Translators: Comment for Timezone America/Moncton
 #: src/Translations.vala:281
 msgid "Atlantic - New Brunswick"
-msgstr ""
+msgstr "Ատլանտյան - Նյու Բրանսուիք"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:283
 msgid "America/Goose_Bay"
-msgstr ""
+msgstr "Ամերիկա/Գուս_Բեյ"
 
 #. /Translators: Comment for Timezone America/Goose_Bay
 #: src/Translations.vala:285
 msgid "Atlantic - Labrador (most areas)"
-msgstr ""
+msgstr "Ատլանտյան - Լաբրադոր (տարածքի մեծ մասը)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:287
 msgid "America/Blanc-Sablon"
-msgstr ""
+msgstr "Ամերիկա/Բլանկ-Սաբլոն"
 
 #. /Translators: Comment for Timezone America/Blanc-Sablon
 #: src/Translations.vala:289
 msgid "AST - QC (Lower North Shore)"
-msgstr ""
+msgstr "AST - QC (Ստորին Հյուսիսային ափ)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:291
 msgid "America/Toronto"
-msgstr ""
+msgstr "Ամերիկա/Տորոնտո"
 
 #. /Translators: Comment for Timezone America/Toronto
 #: src/Translations.vala:293
 msgid "Eastern - ON & QC (most areas)"
-msgstr ""
+msgstr "Արևելյան - ON և QC (տարածքի մեծ մասը)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:295
 msgid "America/Iqaluit"
-msgstr ""
+msgstr "Ամերիկա/Իկալուիտ"
 
 #. /Translators: Comment for Timezone America/Iqaluit
 #: src/Translations.vala:297
 msgid "Eastern - NU (most areas)"
-msgstr ""
+msgstr "Արևելյան - NU (տարածքի մեծ մասը)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:299
 msgid "America/Atikokan"
-msgstr ""
+msgstr "Ամերիկա/Ատիկոկան"
 
 #. /Translators: Comment for Timezone America/Atikokan
 #: src/Translations.vala:301
 msgid "EST - ON (Atikokan), NU (Coral H)"
-msgstr ""
+msgstr "EST - ON (Ատիկոկան), NU (Կորալ Հարբոր)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:303
 msgid "America/Winnipeg"
-msgstr ""
+msgstr "Ամերիկա/Վինիպեգ"
 
 #. /Translators: Comment for Timezone America/Winnipeg
 #: src/Translations.vala:305
 msgid "Central - ON (west), Manitoba"
-msgstr ""
+msgstr "Կենտրոնական - ON (արևմուտք), Մանիտոբա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:307
 msgid "America/Resolute"
-msgstr ""
+msgstr "Ամերիկա/Ռեզոլյուտ"
 
 #. /Translators: Comment for Timezone America/Resolute
 #: src/Translations.vala:309
 msgid "Central - NU (Resolute)"
-msgstr ""
+msgstr "Կենտրոնական - NU (Ռեզոլյուտ)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:311
 msgid "America/Rankin_Inlet"
-msgstr ""
+msgstr "Ամերիկա/Ռանկին_Ինլեթ"
 
 #. /Translators: Comment for Timezone America/Rankin_Inlet
 #: src/Translations.vala:313
 msgid "Central - NU (central)"
-msgstr ""
+msgstr "Կենտրոնական - NU (կենտրոնական մաս)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:315
 msgid "America/Regina"
-msgstr ""
+msgstr "Ամերիկա/Ռեջայնա"
 
 #. /Translators: Comment for Timezone America/Regina
 #: src/Translations.vala:317
 msgid "CST - SK (most areas)"
-msgstr ""
+msgstr "CST - SK (տարածքի մեծ մասը)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:319
 msgid "America/Swift_Current"
-msgstr ""
+msgstr "Ամերիկա/Սվիֆթ_Քարենթ"
 
 #. /Translators: Comment for Timezone America/Swift_Current
 #: src/Translations.vala:321
 msgid "CST - SK (midwest)"
-msgstr ""
+msgstr "CST - SK (միջին արևմուտք)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:323
 msgid "America/Edmonton"
-msgstr ""
+msgstr "Ամերիկա/Էդմոնտոն"
 
 #. /Translators: Comment for Timezone America/Edmonton
 #: src/Translations.vala:325
 msgid "Mountain - AB, BC(E), NT(E), SK(W)"
-msgstr ""
+msgstr "Լեռնային - AB, BC(E), NT(E), SK(W)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:327
 msgid "America/Cambridge_Bay"
-msgstr ""
+msgstr "Ամերիկա/Քեմբրիջ_Բեյ"
 
 #. /Translators: Comment for Timezone America/Cambridge_Bay
 #: src/Translations.vala:329
 msgid "Mountain - NU (west)"
-msgstr ""
+msgstr "Լեռնային - NU (արևմուտք)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:331
 msgid "America/Inuvik"
-msgstr ""
+msgstr "Ամերիկա/Ինուվիկ"
 
 #. /Translators: Comment for Timezone America/Inuvik
 #: src/Translations.vala:333
 msgid "Mountain - NT (west)"
-msgstr ""
+msgstr "Լեռնային - NT (արևմուտք)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:335
 msgid "America/Creston"
-msgstr ""
+msgstr "Ամերիկա/Քրեսթոն"
 
 #. /Translators: Comment for Timezone America/Creston
 #: src/Translations.vala:337
 msgid "MST - BC (Creston)"
-msgstr ""
+msgstr "MST - BC (Քրեսթոն)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:339
 msgid "America/Dawson_Creek"
-msgstr ""
+msgstr "Ամերիկա/Դոուսոն_Քրիք"
 
 #. /Translators: Comment for Timezone America/Dawson_Creek
 #: src/Translations.vala:341
 msgid "MST - BC (Dawson Cr, Ft St John)"
-msgstr ""
+msgstr "MST - BC (Դոուսոն Քրիք, Ֆորտ Սենթ Ջոն)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:343
 msgid "America/Fort_Nelson"
-msgstr ""
+msgstr "Ամերիկա/Ֆորտ_Նելսոն"
 
 #. /Translators: Comment for Timezone America/Fort_Nelson
 #: src/Translations.vala:345
 msgid "MST - BC (Ft Nelson)"
-msgstr ""
+msgstr "MST - BC (Ֆորտ Նելսոն)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:347
 msgid "America/Whitehorse"
-msgstr ""
+msgstr "Ամերիկա/Ուայթհորս"
 
 #. /Translators: Comment for Timezone America/Whitehorse
 #: src/Translations.vala:349
 msgid "MST - Yukon (east)"
-msgstr ""
+msgstr "MST - Յուկոն (արևելք)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:351
 msgid "America/Dawson"
-msgstr ""
+msgstr "Ամերիկա/Դոուսոն"
 
 #. /Translators: Comment for Timezone America/Dawson
 #: src/Translations.vala:353
 msgid "MST - Yukon (west)"
-msgstr ""
+msgstr "MST - Յուկոն (արևմուտք)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:355
 msgid "America/Vancouver"
-msgstr ""
+msgstr "Ամերիկա/Վանկուվեր"
 
 #. /Translators: Comment for Timezone America/Vancouver
 #: src/Translations.vala:357
 msgid "Pacific - BC (most areas)"
-msgstr ""
+msgstr "Խաղաղօվկիանոսյան - BC (տարածքի մեծ մասը)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:359
 msgid "Indian/Cocos"
-msgstr ""
+msgstr "Հնդկական_օվկիանոս/Կոկոսյան_կղզիներ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:361
 msgid "Africa/Kinshasa"
-msgstr ""
+msgstr "Աֆրիկա/Կինշասա"
 
 #. /Translators: Comment for Timezone Africa/Kinshasa
 #: src/Translations.vala:363
 msgid "Dem. Rep. of Congo (west)"
-msgstr ""
+msgstr "Կոնգոյի Դեմոկրատական Հանրապետություն (արևմուտք)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:365
 msgid "Africa/Lubumbashi"
-msgstr ""
+msgstr "Աֆրիկա/Լուբումբաշի"
 
 #. /Translators: Comment for Timezone Africa/Lubumbashi
 #: src/Translations.vala:367
 msgid "Dem. Rep. of Congo (east)"
-msgstr ""
+msgstr "Կոնգոյի Դեմոկրատական Հանրապետություն (արևելք)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:369
 msgid "Africa/Bangui"
-msgstr ""
+msgstr "Աֆրիկա/Բանգի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:371
 msgid "Africa/Brazzaville"
-msgstr ""
+msgstr "Աֆրիկա/Բրազավիլ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:373
 msgid "Europe/Zurich"
-msgstr ""
+msgstr "Եվրոպա/Ցյուրիխ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:375
 msgid "Africa/Abidjan"
-msgstr ""
+msgstr "Աֆրիկա/Աբիջան"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:377
 msgid "Pacific/Rarotonga"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Ռարոտոնգա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:379
 msgid "America/Santiago"
-msgstr ""
+msgstr "Ամերիկա/Սանտյագո"
 
 #. /Translators: Comment for Timezone America/Santiago
 #: src/Translations.vala:381
 msgid "most of Chile"
-msgstr ""
+msgstr "Չիլիի մեծ մասը"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:383
 msgid "America/Punta_Arenas"
-msgstr ""
+msgstr "Ամերիկա/Պունտա_Արենաս"
 
 #. /Translators: Comment for Timezone America/Punta_Arenas
 #: src/Translations.vala:385
 msgid "Region of Magallanes"
-msgstr ""
+msgstr "Մագալյանեսի շրջան"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:387
 msgid "Pacific/Easter"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Զատկի_կղզի"
 
 #. /Translators: Comment for Timezone Pacific/Easter
 #: src/Translations.vala:389
 msgid "Easter Island"
-msgstr ""
+msgstr "Զատկի կղզի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:391
 msgid "Africa/Douala"
-msgstr ""
+msgstr "Աֆրիկա/Դուալա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:393
 msgid "Asia/Shanghai"
-msgstr ""
+msgstr "Ասիա/Շանհայ"
 
 #. /Translators: Comment for Timezone Asia/Shanghai
 #: src/Translations.vala:395
 msgid "Beijing Time"
-msgstr ""
+msgstr "Պեկինի ժամանակ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:397
 msgid "Asia/Urumqi"
-msgstr ""
+msgstr "Ասիա/Ուրումչի"
 
 #. /Translators: Comment for Timezone Asia/Urumqi
 #: src/Translations.vala:399
 msgid "Xinjiang Time"
-msgstr ""
+msgstr "Սինցզյանի ժամանակ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:401
 msgid "America/Bogota"
-msgstr ""
+msgstr "Ամերիկա/Բոգոտա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:403
 msgid "America/Costa_Rica"
-msgstr ""
+msgstr "Ամերիկա/Կոստա_Ռիկա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:405
 msgid "America/Havana"
-msgstr ""
+msgstr "Ամերիկա/Հավանա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:407
 msgid "Atlantic/Cape_Verde"
-msgstr ""
+msgstr "Ատլանտյան_օվկիանոս/Կաբո_Վերդե"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:409
 msgid "America/Curacao"
-msgstr ""
+msgstr "Ամերիկա/Կյուրասաո"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:411
 msgid "Indian/Christmas"
-msgstr ""
+msgstr "Հնդկական_օվկիանոս/Սուրբ_Ծննդյան_կղզի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:413
 msgid "Asia/Nicosia"
-msgstr ""
+msgstr "Ասիա/Նիկոսիա"
 
 #. /Translators: Comment for Timezone Asia/Nicosia
 #: src/Translations.vala:415
 msgid "most of Cyprus"
-msgstr ""
+msgstr "Կիպրոսի մեծ մասը"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:417
 msgid "Asia/Famagusta"
-msgstr ""
+msgstr "Ասիա/Ֆամագուստա"
 
 #. /Translators: Comment for Timezone Asia/Famagusta
 #: src/Translations.vala:419
 msgid "Northern Cyprus"
-msgstr ""
+msgstr "Հյուսիսային Կիպրոս"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:421
 msgid "Europe/Prague"
-msgstr ""
+msgstr "Եվրոպա/Պրահա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:423
 msgid "Europe/Berlin"
-msgstr ""
+msgstr "Եվրոպա/Բեռլին"
 
 #. /Translators: Comment for Timezone Europe/Berlin
 #: src/Translations.vala:425
 msgid "most of Germany"
-msgstr ""
+msgstr "Գերմանիայի մեծ մասը"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:427
 msgid "Europe/Busingen"
-msgstr ""
+msgstr "Եվրոպա/Բյուզինգեն"
 
 #. /Translators: Comment for Timezone Europe/Busingen
 #: src/Translations.vala:429
 msgid "Busingen"
-msgstr ""
+msgstr "Բյուզինգեն"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:431
 msgid "Africa/Djibouti"
-msgstr ""
+msgstr "Աֆրիկա/Ջիբութի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:433
 msgid "Europe/Copenhagen"
-msgstr ""
+msgstr "Եվրոպա/Կոպենհագեն"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:435
 msgid "America/Dominica"
-msgstr ""
+msgstr "Ամերիկա/Դոմինիկա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:437
 msgid "America/Santo_Domingo"
-msgstr ""
+msgstr "Ամերիկա/Սանտո_Դոմինգո"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:439
 msgid "Africa/Algiers"
-msgstr ""
+msgstr "Աֆրիկա/Ալժիր"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:441
 msgid "America/Guayaquil"
-msgstr ""
+msgstr "Ամերիկա/Գուայակիլ"
 
 #. /Translators: Comment for Timezone America/Guayaquil
 #: src/Translations.vala:443
 msgid "Ecuador (mainland)"
-msgstr ""
+msgstr "Էկվադոր (մայրցամաքային մաս)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:445
 msgid "Pacific/Galapagos"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Գալապագոսյան_կղզիներ"
 
 #. /Translators: Comment for Timezone Pacific/Galapagos
 #: src/Translations.vala:447
 msgid "Galapagos Islands"
-msgstr ""
+msgstr "Գալապագոսյան կղզիներ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:449
 msgid "Europe/Tallinn"
-msgstr ""
+msgstr "Եվրոպա/Տալլին"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:451
 msgid "Africa/Cairo"
-msgstr ""
+msgstr "Աֆրիկա/Կահիրե"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:453
 msgid "Africa/El_Aaiun"
-msgstr ""
+msgstr "Աֆրիկա/Էլ_Այուն"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:455
 msgid "Africa/Asmara"
-msgstr ""
+msgstr "Աֆրիկա/Ասմարա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:457
 msgid "Europe/Madrid"
-msgstr ""
+msgstr "Եվրոպա/Մադրիդ"
 
 #. /Translators: Comment for Timezone Europe/Madrid
 #: src/Translations.vala:459
 msgid "Spain (mainland)"
-msgstr ""
+msgstr "Իսպանիա (մայրցամաքային մաս)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:461
 msgid "Africa/Ceuta"
-msgstr ""
+msgstr "Աֆրիկա/Սեուտա"
 
 #. /Translators: Comment for Timezone Africa/Ceuta
 #: src/Translations.vala:463
 msgid "Ceuta, Melilla"
-msgstr ""
+msgstr "Սեուտա, Մելիլյա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:465
 msgid "Atlantic/Canary"
-msgstr ""
+msgstr "Ատլանտյան_օվկիանոս/Կանարյան_կղզիներ"
 
 #. /Translators: Comment for Timezone Atlantic/Canary
 #: src/Translations.vala:467
 msgid "Canary Islands"
-msgstr ""
+msgstr "Կանարյան կղզիներ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:469
 msgid "Africa/Addis_Ababa"
-msgstr ""
+msgstr "Աֆրիկա/Ադիս_Աբեբա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:471
 msgid "Europe/Helsinki"
-msgstr ""
+msgstr "Եվրոպա/Հելսինկի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:473
 msgid "Pacific/Fiji"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Ֆիջի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:475
 msgid "Atlantic/Stanley"
-msgstr ""
+msgstr "Ատլանտյան_օվկիանոս/Սթենլի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:477
 msgid "Pacific/Chuuk"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Չուուկ"
 
 #. /Translators: Comment for Timezone Pacific/Chuuk
 #: src/Translations.vala:479
 msgid "Chuuk/Truk, Yap"
-msgstr ""
+msgstr "Չուուկ/Տրուկ, Յապ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:481
 msgid "Pacific/Pohnpei"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Պոնպեի"
 
 #. /Translators: Comment for Timezone Pacific/Pohnpei
 #: src/Translations.vala:483
 msgid "Pohnpei/Ponape"
-msgstr ""
+msgstr "Պոնպեի/Պոնապե"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:485
 msgid "Pacific/Kosrae"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Կոսրաե"
 
 #. /Translators: Comment for Timezone Pacific/Kosrae
 #: src/Translations.vala:487
 msgid "Kosrae"
-msgstr ""
+msgstr "Կոսրաե"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:489
 msgid "Atlantic/Faroe"
-msgstr ""
+msgstr "Ատլանտյան_օվկիանոս/Ֆարերյան_կղզիներ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:491
 msgid "Europe/Paris"
-msgstr ""
+msgstr "Եվրոպա/Փարիզ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:493
 msgid "Africa/Libreville"
-msgstr ""
+msgstr "Աֆրիկա/Լիբրևիլ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:495
 msgid "Europe/London"
-msgstr ""
+msgstr "Եվրոպա/Լոնդոն"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:497
 msgid "America/Grenada"
-msgstr ""
+msgstr "Ամերիկա/Գրենադա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:499
 msgid "Asia/Tbilisi"
-msgstr ""
+msgstr "Ասիա/Թբիլիսի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:501
 msgid "America/Cayenne"
-msgstr ""
+msgstr "Ամերիկա/Կայեն"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:503
 msgid "Europe/Guernsey"
-msgstr ""
+msgstr "Եվրոպա/Գերնսի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:505
 msgid "Africa/Accra"
-msgstr ""
+msgstr "Աֆրիկա/Աքրա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:507
 msgid "Europe/Gibraltar"
-msgstr ""
+msgstr "Եվրոպա/Ջիբրալթար"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:509
 msgid "America/Nuuk"
-msgstr ""
+msgstr "Ամերիկա/Նուուկ"
 
 #. /Translators: Comment for Timezone America/Nuuk
 #: src/Translations.vala:511
 msgid "most of Greenland"
-msgstr ""
+msgstr "Գրենլանդիայի մեծ մասը"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:513
 msgid "America/Danmarkshavn"
-msgstr ""
+msgstr "Ամերիկա/Դենմարքսհավն"
 
 #. /Translators: Comment for Timezone America/Danmarkshavn
 #: src/Translations.vala:515
 msgid "National Park (east coast)"
-msgstr ""
+msgstr "Ազգային պարկ (արևելյան ափ)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:517
 msgid "America/Scoresbysund"
-msgstr ""
+msgstr "Ամերիկա/Սկորսբիսուն"
 
 #. /Translators: Comment for Timezone America/Scoresbysund
 #: src/Translations.vala:519
 msgid "Scoresbysund/Ittoqqortoormiit"
-msgstr ""
+msgstr "Սկորսբիսուն/Իտոկորտորմիիտ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:521
 msgid "America/Thule"
-msgstr ""
+msgstr "Ամերիկա/Տուլե"
 
 #. /Translators: Comment for Timezone America/Thule
 #: src/Translations.vala:523
 msgid "Thule/Pituffik"
-msgstr ""
+msgstr "Տուլե/Պիտուֆիկ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:525
 msgid "Africa/Banjul"
-msgstr ""
+msgstr "Աֆրիկա/Բանժուլ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:527
 msgid "Africa/Conakry"
-msgstr ""
+msgstr "Աֆրիկա/Կոնակրի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:529
 msgid "America/Guadeloupe"
-msgstr ""
+msgstr "Ամերիկա/Գվադելուպա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:531
 msgid "Africa/Malabo"
-msgstr ""
+msgstr "Աֆրիկա/Մալաբո"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:533
 msgid "Europe/Athens"
-msgstr ""
+msgstr "Եվրոպա/Աթենք"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:535
 msgid "Atlantic/South_Georgia"
-msgstr ""
+msgstr "Ատլանտյան_օվկիանոս/Հարավային_Ջորջիա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:537
 msgid "America/Guatemala"
-msgstr ""
+msgstr "Ամերիկա/Գվատեմալա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:539
 msgid "Pacific/Guam"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Գուամ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:541
 msgid "Africa/Bissau"
-msgstr ""
+msgstr "Աֆրիկա/Բիսաու"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:543
 msgid "America/Guyana"
-msgstr ""
+msgstr "Ամերիկա/Գայանա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:545
 msgid "Asia/Hong_Kong"
-msgstr ""
+msgstr "Ասիա/Հոնկոնգ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:547
 msgid "America/Tegucigalpa"
-msgstr ""
+msgstr "Ամերիկա/Տեգուսիգալպա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:549
 msgid "Europe/Zagreb"
-msgstr ""
+msgstr "Եվրոպա/Զագրեբ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:551
 msgid "America/Port-au-Prince"
-msgstr ""
+msgstr "Ամերիկա/Պորտ-օ-Պրենս"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:553
 msgid "Europe/Budapest"
-msgstr ""
+msgstr "Եվրոպա/Բուդապեշտ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:555
 msgid "Asia/Jakarta"
-msgstr ""
+msgstr "Ասիա/Ջակարտա"
 
 #. /Translators: Comment for Timezone Asia/Jakarta
 #: src/Translations.vala:557
 msgid "Java, Sumatra"
-msgstr ""
+msgstr "Ճավա, Սումատրա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:559
 msgid "Asia/Pontianak"
-msgstr ""
+msgstr "Ասիա/Պոնտիանակ"
 
 #. /Translators: Comment for Timezone Asia/Pontianak
 #: src/Translations.vala:561
 msgid "Borneo (west, central)"
-msgstr ""
+msgstr "Բորնեո (արևմտյան և կենտրոնական մաս)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:563
 msgid "Asia/Makassar"
-msgstr ""
+msgstr "Ասիա/Մակասար"
 
 #. /Translators: Comment for Timezone Asia/Makassar
 #: src/Translations.vala:565
 msgid ""
 "Borneo (east, south), Sulawesi/Celebes, Bali, Nusa Tengarra, Timor (west)"
 msgstr ""
+"Բորնեո (արևելյան և հարավային մաս), Սուլավեսի/Ցելեբես, Բալի, Նուսա Թենգարա, "
+"Թիմոր (արևմուտք)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:567
 msgid "Asia/Jayapura"
-msgstr ""
+msgstr "Ասիա/Ջայապուրա"
 
 #. /Translators: Comment for Timezone Asia/Jayapura
 #: src/Translations.vala:569
 msgid "New Guinea (West Papua / Irian Jaya), Malukus/Moluccas"
-msgstr ""
+msgstr "Նոր Գվինեա (Արևմտյան Պապուա / Իրիան Ջայա), Մալուկյան/Մոլուկյան կղզիներ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:571
 msgid "Europe/Dublin"
-msgstr ""
+msgstr "Եվրոպա/Դուբլին"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:573
 msgid "Asia/Jerusalem"
-msgstr ""
+msgstr "Ասիա/Երուսաղեմ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:575
 msgid "Europe/Isle_of_Man"
-msgstr ""
+msgstr "Եվրոպա/Մեն_կղզի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:577
 msgid "Asia/Kolkata"
-msgstr ""
+msgstr "Ասիա/Կալկաթա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:579
 msgid "Indian/Chagos"
-msgstr ""
+msgstr "Հնդկական_օվկիանոս/Չագոս"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:581
 msgid "Asia/Baghdad"
-msgstr ""
+msgstr "Ասիա/Բաղդադ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:583
 msgid "Asia/Tehran"
-msgstr ""
+msgstr "Ասիա/Թեհրան"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:585
 msgid "Atlantic/Reykjavik"
-msgstr ""
+msgstr "Ատլանտյան_օվկիանոս/Ռեյկյավիկ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:587
 msgid "Europe/Rome"
-msgstr ""
+msgstr "Եվրոպա/Հռոմ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:589
 msgid "Europe/Jersey"
-msgstr ""
+msgstr "Եվրոպա/Ջերսի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:591
 msgid "America/Jamaica"
-msgstr ""
+msgstr "Ամերիկա/Ճամայկա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:593
 msgid "Asia/Amman"
-msgstr ""
+msgstr "Ասիա/Ամման"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:595
 msgid "Asia/Tokyo"
-msgstr ""
+msgstr "Ասիա/Տոկիո"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:597
 msgid "Africa/Nairobi"
-msgstr ""
+msgstr "Աֆրիկա/Նայրոբի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:599
 msgid "Asia/Bishkek"
-msgstr ""
+msgstr "Ասիա/Բիշքեկ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:601
 msgid "Asia/Phnom_Penh"
-msgstr ""
+msgstr "Ասիա/Պնոմպեն"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:603
 msgid "Pacific/Tarawa"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Տարավա"
 
 #. /Translators: Comment for Timezone Pacific/Tarawa
 #: src/Translations.vala:605
 msgid "Gilbert Islands"
-msgstr ""
+msgstr "Գիլբերտի կղզիներ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:607
 msgid "Pacific/Kanton"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Կանտոն"
 
 #. /Translators: Comment for Timezone Pacific/Kanton
 #: src/Translations.vala:609
 msgid "Phoenix Islands"
-msgstr ""
+msgstr "Ֆենիքս կղզիներ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:611
 msgid "Pacific/Kiritimati"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Կիրիտիմատի"
 
 #. /Translators: Comment for Timezone Pacific/Kiritimati
 #: src/Translations.vala:613
 msgid "Line Islands"
-msgstr ""
+msgstr "Լայն կղզիներ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:615
 msgid "Indian/Comoro"
-msgstr ""
+msgstr "Հնդկական_օվկիանոս/Կոմորյան_կղզիներ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:617
 msgid "America/St_Kitts"
-msgstr ""
+msgstr "Ամերիկա/Սենթ_Քիտս"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:619
 msgid "Asia/Pyongyang"
-msgstr ""
+msgstr "Ասիա/Փխենյան"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:621
 msgid "Asia/Seoul"
-msgstr ""
+msgstr "Ասիա/Սեուլ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:623
 msgid "Asia/Kuwait"
-msgstr ""
+msgstr "Ասիա/Քուվեյթ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:625
 msgid "America/Cayman"
-msgstr ""
+msgstr "Ամերիկա/Կայման_կղզիներ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:627
 msgid "Asia/Almaty"
-msgstr ""
+msgstr "Ասիա/Ալմաթի"
 
 #. /Translators: Comment for Timezone Asia/Almaty
 #: src/Translations.vala:629
 msgid "most of Kazakhstan"
-msgstr ""
+msgstr "Ղազախստանի մեծ մասը"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:631
 msgid "Asia/Qyzylorda"
-msgstr ""
+msgstr "Ասիա/Կիզիլորդա"
 
 #. /Translators: Comment for Timezone Asia/Qyzylorda
 #: src/Translations.vala:633
 msgid "Qyzylorda/Kyzylorda/Kzyl-Orda"
-msgstr ""
+msgstr "Կիզիլորդա/Ղզըլորդա/Կզիլ-Օրդա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:635
 msgid "Asia/Qostanay"
-msgstr ""
+msgstr "Ասիա/Կոստանայ"
 
 #. /Translators: Comment for Timezone Asia/Qostanay
 #: src/Translations.vala:637
 msgid "Qostanay/Kostanay/Kustanay"
-msgstr ""
+msgstr "Կոստանայ/Ղոստանայ/Կուստանայ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:639
 msgid "Asia/Aqtobe"
-msgstr ""
+msgstr "Ասիա/Ակտոբե"
 
 #. /Translators: Comment for Timezone Asia/Aqtobe
 #: src/Translations.vala:641
 msgid "Aqtobe/Aktobe"
-msgstr ""
+msgstr "Ակտոբե/Աքթոբե"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:643
 msgid "Asia/Aqtau"
-msgstr ""
+msgstr "Ասիա/Ակտաու"
 
 #. /Translators: Comment for Timezone Asia/Aqtau
 #: src/Translations.vala:645
 msgid "Mangghystau/Mankistau"
-msgstr ""
+msgstr "Մանգիստաու/Մանգիշլակ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:647
 msgid "Asia/Atyrau"
-msgstr ""
+msgstr "Ասիա/Ատիրաու"
 
 #. /Translators: Comment for Timezone Asia/Atyrau
 #: src/Translations.vala:649
 msgid "Atyrau/Atirau/Gur'yev"
-msgstr ""
+msgstr "Ատիրաու/Ատըրաու/Գուրև"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:651
 msgid "Asia/Oral"
-msgstr ""
+msgstr "Ասիա/Օրալ"
 
 #. /Translators: Comment for Timezone Asia/Oral
 #: src/Translations.vala:653
 msgid "West Kazakhstan"
-msgstr ""
+msgstr "Արևմտյան Ղազախստան"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:655
 msgid "Asia/Vientiane"
-msgstr ""
+msgstr "Ասիա/Վյենտյան"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:657
 msgid "Asia/Beirut"
-msgstr ""
+msgstr "Ասիա/Բեյրութ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:659
 msgid "America/St_Lucia"
-msgstr ""
+msgstr "Ամերիկա/Սենթ_Լյուսիա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:661
 msgid "Europe/Vaduz"
-msgstr ""
+msgstr "Եվրոպա/Վադուց"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:663
 msgid "Asia/Colombo"
-msgstr ""
+msgstr "Ասիա/Կոլոմբո"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:665
 msgid "Africa/Monrovia"
-msgstr ""
+msgstr "Աֆրիկա/Մոնրովիա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:667
 msgid "Africa/Maseru"
-msgstr ""
+msgstr "Աֆրիկա/Մասերու"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:669
 msgid "Europe/Vilnius"
-msgstr ""
+msgstr "Եվրոպա/Վիլնյուս"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:671
 msgid "Europe/Luxembourg"
-msgstr ""
+msgstr "Եվրոպա/Լյուքսեմբուրգ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:673
 msgid "Europe/Riga"
-msgstr ""
+msgstr "Եվրոպա/Ռիգա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:675
 msgid "Africa/Tripoli"
-msgstr ""
+msgstr "Աֆրիկա/Տրիպոլի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:677
 msgid "Africa/Casablanca"
-msgstr ""
+msgstr "Աֆրիկա/Կասաբլանկա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:679
 msgid "Europe/Monaco"
-msgstr ""
+msgstr "Եվրոպա/Մոնակո"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:681
 msgid "Europe/Chisinau"
-msgstr ""
+msgstr "Եվրոպա/Քիշնև"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:683
 msgid "Europe/Podgorica"
-msgstr ""
+msgstr "Եվրոպա/Պոդգորիցա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:685
 msgid "America/Marigot"
-msgstr ""
+msgstr "Ամերիկա/Մարիգո"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:687
 msgid "Indian/Antananarivo"
-msgstr ""
+msgstr "Հնդկական_օվկիանոս/Անտանանարիվու"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:689
 msgid "Pacific/Majuro"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Մաջուրո"
 
 #. /Translators: Comment for Timezone Pacific/Majuro
 #: src/Translations.vala:691
 msgid "most of Marshall Islands"
-msgstr ""
+msgstr "Մարշալյան կղզիների մեծ մասը"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:693
 msgid "Pacific/Kwajalein"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Քվաջալեյն"
 
 #. /Translators: Comment for Timezone Pacific/Kwajalein
 #: src/Translations.vala:695
 msgid "Kwajalein"
-msgstr ""
+msgstr "Քվաջալեյն"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:697
 msgid "Europe/Skopje"
-msgstr ""
+msgstr "Եվրոպա/Սկոպյե"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:699
 msgid "Africa/Bamako"
-msgstr ""
+msgstr "Աֆրիկա/Բամակո"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:701
 msgid "Asia/Yangon"
-msgstr ""
+msgstr "Ասիա/Յանգոն"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:703
 msgid "Asia/Ulaanbaatar"
-msgstr ""
+msgstr "Ասիա/Ուլան_Բատոր"
 
 #. /Translators: Comment for Timezone Asia/Ulaanbaatar
 #: src/Translations.vala:705
 msgid "most of Mongolia"
-msgstr ""
+msgstr "Մոնղոլիայի մեծ մասը"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:707
 msgid "Asia/Hovd"
-msgstr ""
+msgstr "Ասիա/Հովդ"
 
 #. /Translators: Comment for Timezone Asia/Hovd
 #: src/Translations.vala:709
 msgid "Bayan-Olgiy, Govi-Altai, Hovd, Uvs, Zavkhan"
-msgstr ""
+msgstr "Բայան-Օլգիյ, Գովի-Ալթայ, Հովդ, Ուվս, Զավխան"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:711
 msgid "Asia/Choibalsan"
-msgstr ""
+msgstr "Ասիա/Չոյբալսան"
 
 #. /Translators: Comment for Timezone Asia/Choibalsan
 #: src/Translations.vala:713
 msgid "Dornod, Sukhbaatar"
-msgstr ""
+msgstr "Դորնոդ, Սուխբաատար"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:715
 msgid "Asia/Macau"
-msgstr ""
+msgstr "Ասիա/Մակաո"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:717
 msgid "Pacific/Saipan"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Սայպան"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:719
 msgid "America/Martinique"
-msgstr ""
+msgstr "Ամերիկա/Մարտինիկա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:721
 msgid "Africa/Nouakchott"
-msgstr ""
+msgstr "Աֆրիկա/Նուակշոտ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:723
 msgid "America/Montserrat"
-msgstr ""
+msgstr "Ամերիկա/Մոնսեռատ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:725
 msgid "Europe/Malta"
-msgstr ""
+msgstr "Եվրոպա/Մալթա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:727
 msgid "Indian/Mauritius"
-msgstr ""
+msgstr "Հնդկական_օվկիանոս/Մավրիկիոս"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:729
 msgid "Indian/Maldives"
-msgstr ""
+msgstr "Հնդկական_օվկիանոս/Մալդիվներ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:731
 msgid "Africa/Blantyre"
-msgstr ""
+msgstr "Աֆրիկա/Բլանթայր"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:733
 msgid "America/Mexico_City"
-msgstr ""
+msgstr "Ամերիկա/Մեխիկո"
 
 #. /Translators: Comment for Timezone America/Mexico_City
 #: src/Translations.vala:735
 msgid "Central Mexico"
-msgstr ""
+msgstr "Կենտրոնական Մեքսիկա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:737
 msgid "America/Cancun"
-msgstr ""
+msgstr "Ամերիկա/Կանկուն"
 
 #. /Translators: Comment for Timezone America/Cancun
 #: src/Translations.vala:739
 msgid "Quintana Roo"
-msgstr ""
+msgstr "Կինտանա Ռո"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:741
 msgid "America/Merida"
-msgstr ""
+msgstr "Ամերիկա/Մերիդա"
 
 #. /Translators: Comment for Timezone America/Merida
 #: src/Translations.vala:743
 msgid "Campeche, Yucatan"
-msgstr ""
+msgstr "Կամպեչե, Յուկատան"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:745
 msgid "America/Monterrey"
-msgstr ""
+msgstr "Ամերիկա/Մոնտեռեյ"
 
 #. /Translators: Comment for Timezone America/Monterrey
 #: src/Translations.vala:747
 msgid "Durango; Coahuila, Nuevo Leon, Tamaulipas (most areas)"
-msgstr ""
+msgstr "Դուրանգո; Կոաուիլա, Նուևո Լեոն, Տամաուլիպաս (տարածքի մեծ մասը)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:749
 msgid "America/Matamoros"
-msgstr ""
+msgstr "Ամերիկա/Մատամորոս"
 
 #. /Translators: Comment for Timezone America/Matamoros
 #: src/Translations.vala:751
 msgid "Coahuila, Nuevo Leon, Tamaulipas (US border)"
-msgstr ""
+msgstr "Կոաուիլա, Նուևո Լեոն, Տամաուլիպաս (ԱՄՆ-ի սահման)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:753
 msgid "America/Chihuahua"
-msgstr ""
+msgstr "Ամերիկա/Չիուաուա"
 
 #. /Translators: Comment for Timezone America/Chihuahua
 #: src/Translations.vala:755
 msgid "Chihuahua (most areas)"
-msgstr ""
+msgstr "Չիուաուա (տարածքի մեծ մասը)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:757
 msgid "America/Ciudad_Juarez"
-msgstr ""
+msgstr "Ամերիկա/Սյուդադ_Խուարես"
 
 #. /Translators: Comment for Timezone America/Ciudad_Juarez
 #: src/Translations.vala:759
 msgid "Chihuahua (US border - west)"
-msgstr ""
+msgstr "Չիուաուա (ԱՄՆ-ի սահման - արևմուտք)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:761
 msgid "America/Ojinaga"
-msgstr ""
+msgstr "Ամերիկա/Օխինագա"
 
 #. /Translators: Comment for Timezone America/Ojinaga
 #: src/Translations.vala:763
 msgid "Chihuahua (US border - east)"
-msgstr ""
+msgstr "Չիուաուա (ԱՄՆ-ի սահման - արևելք)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:765
 msgid "America/Mazatlan"
-msgstr ""
+msgstr "Ամերիկա/Մազաթլան"
 
 #. /Translators: Comment for Timezone America/Mazatlan
 #: src/Translations.vala:767
 msgid "Baja California Sur, Nayarit (most areas), Sinaloa"
-msgstr ""
+msgstr "Հարավային Ստորին Կալիֆոռնիա, Նայարիտ (տարածքի մեծ մասը), Սինալոա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:769
 msgid "America/Bahia_Banderas"
-msgstr ""
+msgstr "Ամերիկա/Բաիյա_Բանդերաս"
 
 #. /Translators: Comment for Timezone America/Bahia_Banderas
 #: src/Translations.vala:771
 msgid "Bahia de Banderas"
-msgstr ""
+msgstr "Բաիյա դե Բանդերաս"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:773
 msgid "America/Hermosillo"
-msgstr ""
+msgstr "Ամերիկա/Էրմոսիլյո"
 
 #. /Translators: Comment for Timezone America/Hermosillo
 #: src/Translations.vala:775
 msgid "Sonora"
-msgstr ""
+msgstr "Սոնորա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:777
 msgid "America/Tijuana"
-msgstr ""
+msgstr "Ամերիկա/Տիխուանա"
 
 #. /Translators: Comment for Timezone America/Tijuana
 #: src/Translations.vala:779
 msgid "Baja California"
-msgstr ""
+msgstr "Ստորին Կալիֆոռնիա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:781
 msgid "Asia/Kuala_Lumpur"
-msgstr ""
+msgstr "Ասիա/Կուալա_Լումպուր"
 
 #. /Translators: Comment for Timezone Asia/Kuala_Lumpur
 #: src/Translations.vala:783
 msgid "Malaysia (peninsula)"
-msgstr ""
+msgstr "Մալայզիա (թերակղզի)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:785
 msgid "Asia/Kuching"
-msgstr ""
+msgstr "Ասիա/Կուչինգ"
 
 #. /Translators: Comment for Timezone Asia/Kuching
 #: src/Translations.vala:787
 msgid "Sabah, Sarawak"
-msgstr ""
+msgstr "Սաբահ, Սարավակ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:789
 msgid "Africa/Maputo"
-msgstr ""
+msgstr "Աֆրիկա/Մապուտու"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:791
 msgid "Africa/Windhoek"
-msgstr ""
+msgstr "Աֆրիկա/Վինդհուկ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:793
 msgid "Pacific/Noumea"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Նումեա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:795
 msgid "Africa/Niamey"
-msgstr ""
+msgstr "Աֆրիկա/Նիամեյ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:797
 msgid "Pacific/Norfolk"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Նորֆոլկ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:799
 msgid "Africa/Lagos"
-msgstr ""
+msgstr "Աֆրիկա/Լագոս"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:801
 msgid "America/Managua"
-msgstr ""
+msgstr "Ամերիկա/Մանագուա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:803
 msgid "Europe/Amsterdam"
-msgstr ""
+msgstr "Եվրոպա/Ամստերդամ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:805
 msgid "Europe/Oslo"
-msgstr ""
+msgstr "Եվրոպա/Օսլո"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:807
 msgid "Asia/Kathmandu"
-msgstr ""
+msgstr "Ասիա/Կատմանդու"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:809
 msgid "Pacific/Nauru"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Նաուրու"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:811
 msgid "Pacific/Niue"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Նիուե"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:813
 msgid "Pacific/Auckland"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Օքլենդ"
 
 #. /Translators: Comment for Timezone Pacific/Auckland
 #: src/Translations.vala:815
 msgid "most of New Zealand"
-msgstr ""
+msgstr "Նոր Զելանդիայի մեծ մասը"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:817
 msgid "Pacific/Chatham"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Չաթեմ_կղզի"
 
 #. /Translators: Comment for Timezone Pacific/Chatham
 #: src/Translations.vala:819
 msgid "Chatham Islands"
-msgstr ""
+msgstr "Չաթեմ կղզիներ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:821
 msgid "Asia/Muscat"
-msgstr ""
+msgstr "Ասիա/Մասկատ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:823
 msgid "America/Panama"
-msgstr ""
+msgstr "Ամերիկա/Պանամա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:825
 msgid "America/Lima"
-msgstr ""
+msgstr "Ամերիկա/Լիմա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:827
 msgid "Pacific/Tahiti"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Թաիթի"
 
 #. /Translators: Comment for Timezone Pacific/Tahiti
 #: src/Translations.vala:829
 msgid "Society Islands"
-msgstr ""
+msgstr "Ընկերության կղզիներ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:831
 msgid "Pacific/Marquesas"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Մարկիզյան_կղզիներ"
 
 #. /Translators: Comment for Timezone Pacific/Marquesas
 #: src/Translations.vala:833
 msgid "Marquesas Islands"
-msgstr ""
+msgstr "Մարկիզյան կղզիներ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:835
 msgid "Pacific/Gambier"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Գամբյե_կղզիներ"
 
 #. /Translators: Comment for Timezone Pacific/Gambier
 #: src/Translations.vala:837
 msgid "Gambier Islands"
-msgstr ""
+msgstr "Գամբյե կղզիներ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:839
 msgid "Pacific/Port_Moresby"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Պորտ_Մորսբի"
 
 #. /Translators: Comment for Timezone Pacific/Port_Moresby
 #: src/Translations.vala:841
 msgid "most of Papua New Guinea"
-msgstr ""
+msgstr "Պապուա Նոր Գվինեայի մեծ մասը"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:843
 msgid "Pacific/Bougainville"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Բուգենվիլ"
 
 #. /Translators: Comment for Timezone Pacific/Bougainville
 #: src/Translations.vala:845
 msgid "Bougainville"
-msgstr ""
+msgstr "Բուգենվիլ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:847
 msgid "Asia/Manila"
-msgstr ""
+msgstr "Ասիա/Մանիլա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:849
 msgid "Asia/Karachi"
-msgstr ""
+msgstr "Ասիա/Կարաչի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:851
 msgid "Europe/Warsaw"
-msgstr ""
+msgstr "Եվրոպա/Վարշավա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:853
 msgid "America/Miquelon"
-msgstr ""
+msgstr "Ամերիկա/Միքելոն"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:855
 msgid "Pacific/Pitcairn"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Պիտկեռն"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:857
 msgid "America/Puerto_Rico"
-msgstr ""
+msgstr "Ամերիկա/Պուերտո_Ռիկո"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:859
 msgid "Asia/Gaza"
-msgstr ""
+msgstr "Ասիա/Գազա"
 
 #. /Translators: Comment for Timezone Asia/Gaza
 #: src/Translations.vala:861
 msgid "Gaza Strip"
-msgstr ""
+msgstr "Գազայի հատված"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:863
 msgid "Asia/Hebron"
-msgstr ""
+msgstr "Ասիա/Հեբրոն"
 
 #. /Translators: Comment for Timezone Asia/Hebron
 #: src/Translations.vala:865
 msgid "West Bank"
-msgstr ""
+msgstr "Արևմտյան ափ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:867
 msgid "Europe/Lisbon"
-msgstr ""
+msgstr "Եվրոպա/Լիսաբոն"
 
 #. /Translators: Comment for Timezone Europe/Lisbon
 #: src/Translations.vala:869
 msgid "Portugal (mainland)"
-msgstr ""
+msgstr "Պորտուգալիա (մայրցամաքային մաս)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:871
 msgid "Atlantic/Madeira"
-msgstr ""
+msgstr "Ատլանտյան_օվկիանոս/Մադեյրա"
 
 #. /Translators: Comment for Timezone Atlantic/Madeira
 #: src/Translations.vala:873
 msgid "Madeira Islands"
-msgstr ""
+msgstr "Մադեյրա կղզիներ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:875
 msgid "Atlantic/Azores"
-msgstr ""
+msgstr "Ատլանտյան_օվկիանոս/Ազորյան_կղզիներ"
 
 #. /Translators: Comment for Timezone Atlantic/Azores
 #: src/Translations.vala:877
 msgid "Azores"
-msgstr ""
+msgstr "Ազորյան կղզիներ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:879
 msgid "Pacific/Palau"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Պալաու"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:881
 msgid "America/Asuncion"
-msgstr ""
+msgstr "Ամերիկա/Ասունսյոն"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:883
 msgid "Asia/Qatar"
-msgstr ""
+msgstr "Ասիա/Կատար"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:885
 msgid "Indian/Reunion"
-msgstr ""
+msgstr "Հնդկական_օվկիանոս/Ռեյունիոն"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:887
 msgid "Europe/Bucharest"
-msgstr ""
+msgstr "Եվրոպա/Բուխարեստ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:889
 msgid "Europe/Belgrade"
-msgstr ""
+msgstr "Եվրոպա/Բելգրադ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:891
 msgid "Europe/Kaliningrad"
-msgstr ""
+msgstr "Եվրոպա/Կալինինգրադ"
 
 #. /Translators: Comment for Timezone Europe/Kaliningrad
 #: src/Translations.vala:893
 msgid "MSK-01 - Kaliningrad"
-msgstr ""
+msgstr "MSK-01 - Կալինինգրադ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:895
 msgid "Europe/Moscow"
-msgstr ""
+msgstr "Եվրոպա/Մոսկվա"
 
 #. /Translators: Comment for Timezone Europe/Moscow
 #: src/Translations.vala:897
 msgid "MSK+00 - Moscow area"
-msgstr ""
+msgstr "MSK+00 - Մոսկվայի շրջան"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:899
 msgid "Europe/Simferopol"
-msgstr ""
+msgstr "Եվրոպա/Սիմֆերոպոլ"
 
 #. /Translators: Comment for Timezone Europe/Simferopol
 #: src/Translations.vala:901
 msgid "Crimea"
-msgstr ""
+msgstr "Ղրիմ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:903
 msgid "Europe/Kirov"
-msgstr ""
+msgstr "Եվրոպա/Կիրով"
 
 #. /Translators: Comment for Timezone Europe/Kirov
 #: src/Translations.vala:905
 msgid "MSK+00 - Kirov"
-msgstr ""
+msgstr "MSK+00 - Կիրով"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:907
 msgid "Europe/Volgograd"
-msgstr ""
+msgstr "Եվրոպա/Վոլգոգրադ"
 
 #. /Translators: Comment for Timezone Europe/Volgograd
 #: src/Translations.vala:909
 msgid "MSK+00 - Volgograd"
-msgstr ""
+msgstr "MSK+00 - Վոլգոգրադ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:911
 msgid "Europe/Astrakhan"
-msgstr ""
+msgstr "Եվրոպա/Աստրախան"
 
 #. /Translators: Comment for Timezone Europe/Astrakhan
 #: src/Translations.vala:913
 msgid "MSK+01 - Astrakhan"
-msgstr ""
+msgstr "MSK+01 - Աստրախան"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:915
 msgid "Europe/Saratov"
-msgstr ""
+msgstr "Եվրոպա/Սարատով"
 
 #. /Translators: Comment for Timezone Europe/Saratov
 #: src/Translations.vala:917
 msgid "MSK+01 - Saratov"
-msgstr ""
+msgstr "MSK+01 - Սարատով"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:919
 msgid "Europe/Ulyanovsk"
-msgstr ""
+msgstr "Եվրոպա/Ուլյանովսկ"
 
 #. /Translators: Comment for Timezone Europe/Ulyanovsk
 #: src/Translations.vala:921
 msgid "MSK+01 - Ulyanovsk"
-msgstr ""
+msgstr "MSK+01 - Ուլյանովսկ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:923
 msgid "Europe/Samara"
-msgstr ""
+msgstr "Եվրոպա/Սամարա"
 
 #. /Translators: Comment for Timezone Europe/Samara
 #: src/Translations.vala:925
 msgid "MSK+01 - Samara, Udmurtia"
-msgstr ""
+msgstr "MSK+01 - Սամարա, Ուդմուրտիա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:927
 msgid "Asia/Yekaterinburg"
-msgstr ""
+msgstr "Ասիա/Եկատերինբուրգ"
 
 #. /Translators: Comment for Timezone Asia/Yekaterinburg
 #: src/Translations.vala:929
 msgid "MSK+02 - Urals"
-msgstr ""
+msgstr "MSK+02 - Ուրալ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:931
 msgid "Asia/Omsk"
-msgstr ""
+msgstr "Ասիա/Օմսկ"
 
 #. /Translators: Comment for Timezone Asia/Omsk
 #: src/Translations.vala:933
 msgid "MSK+03 - Omsk"
-msgstr ""
+msgstr "MSK+03 - Օմսկ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:935
 msgid "Asia/Novosibirsk"
-msgstr ""
+msgstr "Ասիա/Նովոսիբիրսկ"
 
 #. /Translators: Comment for Timezone Asia/Novosibirsk
 #: src/Translations.vala:937
 msgid "MSK+04 - Novosibirsk"
-msgstr ""
+msgstr "MSK+04 - Նովոսիբիրսկ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:939
 msgid "Asia/Barnaul"
-msgstr ""
+msgstr "Ասիա/Բառնաուլ"
 
 #. /Translators: Comment for Timezone Asia/Barnaul
 #: src/Translations.vala:941
 msgid "MSK+04 - Altai"
-msgstr ""
+msgstr "MSK+04 - Ալթայ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:943
 msgid "Asia/Tomsk"
-msgstr ""
+msgstr "Ասիա/Տոմսկ"
 
 #. /Translators: Comment for Timezone Asia/Tomsk
 #: src/Translations.vala:945
 msgid "MSK+04 - Tomsk"
-msgstr ""
+msgstr "MSK+04 - Տոմսկ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:947
 msgid "Asia/Novokuznetsk"
-msgstr ""
+msgstr "Ասիա/Նովոկուզնեցկ"
 
 #. /Translators: Comment for Timezone Asia/Novokuznetsk
 #: src/Translations.vala:949
 msgid "MSK+04 - Kemerovo"
-msgstr ""
+msgstr "MSK+04 - Կեմերովո"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:951
 msgid "Asia/Krasnoyarsk"
-msgstr ""
+msgstr "Ասիա/Կրասնոյարսկ"
 
 #. /Translators: Comment for Timezone Asia/Krasnoyarsk
 #: src/Translations.vala:953
 msgid "MSK+04 - Krasnoyarsk area"
-msgstr ""
+msgstr "MSK+04 - Կրասնոյարսկի շրջան"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:955
 msgid "Asia/Irkutsk"
-msgstr ""
+msgstr "Ասիա/Իրկուտսկ"
 
 #. /Translators: Comment for Timezone Asia/Irkutsk
 #: src/Translations.vala:957
 msgid "MSK+05 - Irkutsk, Buryatia"
-msgstr ""
+msgstr "MSK+05 - Իրկուտսկ, Բուրյաթիա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:959
 msgid "Asia/Chita"
-msgstr ""
+msgstr "Ասիա/Չիտա"
 
 #. /Translators: Comment for Timezone Asia/Chita
 #: src/Translations.vala:961
 msgid "MSK+06 - Zabaykalsky"
-msgstr ""
+msgstr "MSK+06 - Անդրբայկալյան երկրամաս"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:963
 msgid "Asia/Yakutsk"
-msgstr ""
+msgstr "Ասիա/Յակուտսկ"
 
 #. /Translators: Comment for Timezone Asia/Yakutsk
 #: src/Translations.vala:965
 msgid "MSK+06 - Lena River"
-msgstr ""
+msgstr "MSK+06 - Լենա գետ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:967
 msgid "Asia/Khandyga"
-msgstr ""
+msgstr "Ասիա/Խանդիգա"
 
 #. /Translators: Comment for Timezone Asia/Khandyga
 #: src/Translations.vala:969
 msgid "MSK+06 - Tomponsky, Ust-Maysky"
-msgstr ""
+msgstr "MSK+06 - Տոմպոնսկի, Ուստ-Մայսկի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:971
 msgid "Asia/Vladivostok"
-msgstr ""
+msgstr "Ասիա/Վլադիվոստոկ"
 
 #. /Translators: Comment for Timezone Asia/Vladivostok
 #: src/Translations.vala:973
 msgid "MSK+07 - Amur River"
-msgstr ""
+msgstr "MSK+07 - Ամուր գետ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:975
 msgid "Asia/Ust-Nera"
-msgstr ""
+msgstr "Ասիա/Ուստ-Ներա"
 
 #. /Translators: Comment for Timezone Asia/Ust-Nera
 #: src/Translations.vala:977
 msgid "MSK+07 - Oymyakonsky"
-msgstr ""
+msgstr "MSK+07 - Օյմյակոնսկի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:979
 msgid "Asia/Magadan"
-msgstr ""
+msgstr "Ասիա/Մագադան"
 
 #. /Translators: Comment for Timezone Asia/Magadan
 #: src/Translations.vala:981
 msgid "MSK+08 - Magadan"
-msgstr ""
+msgstr "MSK+08 - Մագադան"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:983
 msgid "Asia/Sakhalin"
-msgstr ""
+msgstr "Ասիա/Սախալին"
 
 #. /Translators: Comment for Timezone Asia/Sakhalin
 #: src/Translations.vala:985
 msgid "MSK+08 - Sakhalin Island"
-msgstr ""
+msgstr "MSK+08 - Սախալին կղզի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:987
 msgid "Asia/Srednekolymsk"
-msgstr ""
+msgstr "Ասիա/Սրեդնեկոլիմսկ"
 
 #. /Translators: Comment for Timezone Asia/Srednekolymsk
 #: src/Translations.vala:989
 msgid "MSK+08 - Sakha (E), N Kuril Is"
-msgstr ""
+msgstr "MSK+08 - Սախա (արևելք), Հյուսիսային Կուրիլյան կղզիներ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:991
 msgid "Asia/Kamchatka"
-msgstr ""
+msgstr "Ասիա/Կամչատկա"
 
 #. /Translators: Comment for Timezone Asia/Kamchatka
 #: src/Translations.vala:993
 msgid "MSK+09 - Kamchatka"
-msgstr ""
+msgstr "MSK+09 - Կամչատկա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:995
 msgid "Asia/Anadyr"
-msgstr ""
+msgstr "Ասիա/Անադիր"
 
 #. /Translators: Comment for Timezone Asia/Anadyr
 #: src/Translations.vala:997
 msgid "MSK+09 - Bering Sea"
-msgstr ""
+msgstr "MSK+09 - Բերինգի ծով"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:999
 msgid "Africa/Kigali"
-msgstr ""
+msgstr "Աֆրիկա/Կիգալի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1001
 msgid "Asia/Riyadh"
-msgstr ""
+msgstr "Ասիա/Էր_Ռիադ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1003
 msgid "Pacific/Guadalcanal"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Գուադալկանալ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1005
 msgid "Indian/Mahe"
-msgstr ""
+msgstr "Հնդկական_օվկիանոս/Մաէ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1007
 msgid "Africa/Khartoum"
-msgstr ""
+msgstr "Աֆրիկա/Խարթում"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1009
 msgid "Europe/Stockholm"
-msgstr ""
+msgstr "Եվրոպա/Ստոկհոլմ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1011
 msgid "Asia/Singapore"
-msgstr ""
+msgstr "Ասիա/Սինգապուր"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1013
 msgid "Atlantic/St_Helena"
-msgstr ""
+msgstr "Ատլանտյան_օվկիանոս/Սուրբ_Հեղինեի_կղզի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1015
 msgid "Europe/Ljubljana"
-msgstr ""
+msgstr "Եվրոպա/Լյուբլյանա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1017
 msgid "Arctic/Longyearbyen"
-msgstr ""
+msgstr "Արկտիկա/Լոնգյիրբյեն"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1019
 msgid "Europe/Bratislava"
-msgstr ""
+msgstr "Եվրոպա/Բրատիսլավա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1021
 msgid "Africa/Freetown"
-msgstr ""
+msgstr "Աֆրիկա/Ֆրիթաուն"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1023
 msgid "Europe/San_Marino"
-msgstr ""
+msgstr "Եվրոպա/Սան_Մարինո"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1025
 msgid "Africa/Dakar"
-msgstr ""
+msgstr "Աֆրիկա/Դաքար"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1027
 msgid "Africa/Mogadishu"
-msgstr ""
+msgstr "Աֆրիկա/Մոգադիշո"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1029
 msgid "America/Paramaribo"
-msgstr ""
+msgstr "Ամերիկա/Պարամարիբո"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1031
 msgid "Africa/Juba"
-msgstr ""
+msgstr "Աֆրիկա/Ջուբա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1033
 msgid "Africa/Sao_Tome"
-msgstr ""
+msgstr "Աֆրիկա/Սան_Տոմե"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1035
 msgid "America/El_Salvador"
-msgstr ""
+msgstr "Ամերիկա/Սալվադոր"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1037
 msgid "America/Lower_Princes"
-msgstr ""
+msgstr "Ամերիկա/Լոուեր_Պրինսես_Քվորթեր"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1039
 msgid "Asia/Damascus"
-msgstr ""
+msgstr "Ասիա/Դամասկոս"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1041
 msgid "Africa/Mbabane"
-msgstr ""
+msgstr "Աֆրիկա/Մբաբանե"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1043
 msgid "America/Grand_Turk"
-msgstr ""
+msgstr "Ամերիկա/Գրանդ_Տյորք"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1045
 msgid "Africa/Ndjamena"
-msgstr ""
+msgstr "Աֆրիկա/Նջամենա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1047
 msgid "Indian/Kerguelen"
-msgstr ""
+msgstr "Հնդկական_օվկիանոս/Կերգելեն"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1049
 msgid "Africa/Lome"
-msgstr ""
+msgstr "Աֆրիկա/Լոմե"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1051
 msgid "Asia/Bangkok"
-msgstr ""
+msgstr "Ասիա/Բանգկոկ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1053
 msgid "Asia/Dushanbe"
-msgstr ""
+msgstr "Ասիա/Դուշանբե"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1055
 msgid "Pacific/Fakaofo"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Ֆակաոֆո"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1057
 msgid "Asia/Dili"
-msgstr ""
+msgstr "Ասիա/Դիլի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1059
 msgid "Asia/Ashgabat"
-msgstr ""
+msgstr "Ասիա/Աշխաբադ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1061
 msgid "Africa/Tunis"
-msgstr ""
+msgstr "Աֆրիկա/Թունիս"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1063
 msgid "Pacific/Tongatapu"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Տոնգատապու"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1065
 msgid "Europe/Istanbul"
-msgstr ""
+msgstr "Եվրոպա/Ստամբուլ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1067
 msgid "America/Port_of_Spain"
-msgstr ""
+msgstr "Ամերիկա/Պորտ-օֆ-Սփեյն"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1069
 msgid "Pacific/Funafuti"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Ֆունաֆուտի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1071
 msgid "Asia/Taipei"
-msgstr ""
+msgstr "Ասիա/Թայպեյ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1073
 msgid "Africa/Dar_es_Salaam"
-msgstr ""
+msgstr "Աֆրիկա/Դար_էս_Սալամ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1075
 msgid "Europe/Kyiv"
-msgstr ""
+msgstr "Եվրոպա/Կիև"
 
 #. /Translators: Comment for Timezone Europe/Kyiv
 #: src/Translations.vala:1077
 msgid "most of Ukraine"
-msgstr ""
+msgstr "Ուկրաինայի մեծ մասը"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1079
 msgid "Africa/Kampala"
-msgstr ""
+msgstr "Աֆրիկա/Կամպալա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1081
 msgid "Pacific/Midway"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Միդուեյ_կղզի"
 
 #. /Translators: Comment for Timezone Pacific/Midway
 #: src/Translations.vala:1083
 msgid "Midway Islands"
-msgstr ""
+msgstr "Միդուեյ կղզիներ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1085
 msgid "Pacific/Wake"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Ուեյք_կղզի"
 
 #. /Translators: Comment for Timezone Pacific/Wake
 #: src/Translations.vala:1087
 msgid "Wake Island"
-msgstr ""
+msgstr "Ուեյք կղզի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1089
 msgid "America/New_York"
-msgstr ""
+msgstr "Ամերիկա/Նյու_Յորք"
 
 #. /Translators: Comment for Timezone America/New_York
 #: src/Translations.vala:1091
 msgid "Eastern (most areas)"
-msgstr ""
+msgstr "Արևելյան (տարածքի մեծ մասը)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1093
 msgid "America/Detroit"
-msgstr ""
+msgstr "Ամերիկա/Դետրոյթ"
 
 #. /Translators: Comment for Timezone America/Detroit
 #: src/Translations.vala:1095
 msgid "Eastern - MI (most areas)"
-msgstr ""
+msgstr "Արևելյան - MI (տարածքի մեծ մասը)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1097
 msgid "America/Kentucky/Louisville"
-msgstr ""
+msgstr "Ամերիկա/Կենտուկի/Լուիսվիլ"
 
 #. /Translators: Comment for Timezone America/Kentucky/Louisville
 #: src/Translations.vala:1099
 msgid "Eastern - KY (Louisville area)"
-msgstr ""
+msgstr "Արևելյան - KY (Լուիսվիլի շրջան)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1101
 msgid "America/Kentucky/Monticello"
-msgstr ""
+msgstr "Ամերիկա/Կենտուկի/Մոնտիսելո"
 
 #. /Translators: Comment for Timezone America/Kentucky/Monticello
 #: src/Translations.vala:1103
 msgid "Eastern - KY (Wayne)"
-msgstr ""
+msgstr "Արևելյան - KY (Ուեյն)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1105
 msgid "America/Indiana/Indianapolis"
-msgstr ""
+msgstr "Ամերիկա/Ինդիանա/Ինդիանապոլիս"
 
 #. /Translators: Comment for Timezone America/Indiana/Indianapolis
 #: src/Translations.vala:1107
 msgid "Eastern - IN (most areas)"
-msgstr ""
+msgstr "Արևելյան - IN (տարածքի մեծ մասը)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1109
 msgid "America/Indiana/Vincennes"
-msgstr ""
+msgstr "Ամերիկա/Ինդիանա/Վինսենս"
 
 #. /Translators: Comment for Timezone America/Indiana/Vincennes
 #: src/Translations.vala:1111
 msgid "Eastern - IN (Da, Du, K, Mn)"
-msgstr ""
+msgstr "Արևելյան - IN (Da, Du, K, Mn)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1113
 msgid "America/Indiana/Winamac"
-msgstr ""
+msgstr "Ամերիկա/Ինդիանա/Վինամակ"
 
 #. /Translators: Comment for Timezone America/Indiana/Winamac
 #: src/Translations.vala:1115
 msgid "Eastern - IN (Pulaski)"
-msgstr ""
+msgstr "Արևելյան - IN (Պուլասկի)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1117
 msgid "America/Indiana/Marengo"
-msgstr ""
+msgstr "Ամերիկա/Ինդիանա/Մարենգո"
 
 #. /Translators: Comment for Timezone America/Indiana/Marengo
 #: src/Translations.vala:1119
 msgid "Eastern - IN (Crawford)"
-msgstr ""
+msgstr "Արևելյան - IN (Քրոուֆորդ)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1121
 msgid "America/Indiana/Petersburg"
-msgstr ""
+msgstr "Ամերիկա/Ինդիանա/Պետերսբուրգ"
 
 #. /Translators: Comment for Timezone America/Indiana/Petersburg
 #: src/Translations.vala:1123
 msgid "Eastern - IN (Pike)"
-msgstr ""
+msgstr "Արևելյան - IN (Փայք)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1125
 msgid "America/Indiana/Vevay"
-msgstr ""
+msgstr "Ամերիկա/Ինդիանա/Վիվեյ"
 
 #. /Translators: Comment for Timezone America/Indiana/Vevay
 #: src/Translations.vala:1127
 msgid "Eastern - IN (Switzerland)"
-msgstr ""
+msgstr "Արևելյան - IN (Սուիցերլենդ)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1129
 msgid "America/Chicago"
-msgstr ""
+msgstr "Ամերիկա/Չիկագո"
 
 #. /Translators: Comment for Timezone America/Chicago
 #: src/Translations.vala:1131
 msgid "Central (most areas)"
-msgstr ""
+msgstr "Կենտրոնական (տարածքի մեծ մասը)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1133
 msgid "America/Indiana/Tell_City"
-msgstr ""
+msgstr "Ամերիկա/Ինդիանա/Թել_Սիթի"
 
 #. /Translators: Comment for Timezone America/Indiana/Tell_City
 #: src/Translations.vala:1135
 msgid "Central - IN (Perry)"
-msgstr ""
+msgstr "Կենտրոնական - IN (Փերի)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1137
 msgid "America/Indiana/Knox"
-msgstr ""
+msgstr "Ամերիկա/Ինդիանա/Նոքս"
 
 #. /Translators: Comment for Timezone America/Indiana/Knox
 #: src/Translations.vala:1139
 msgid "Central - IN (Starke)"
-msgstr ""
+msgstr "Կենտրոնական - IN (Սթարկ)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1141
 msgid "America/Menominee"
-msgstr ""
+msgstr "Ամերիկա/Մենոմինի"
 
 #. /Translators: Comment for Timezone America/Menominee
 #: src/Translations.vala:1143
 msgid "Central - MI (Wisconsin border)"
-msgstr ""
+msgstr "Կենտրոնական - MI (Վիսկոնսինի սահման)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1145
 msgid "America/North_Dakota/Center"
-msgstr ""
+msgstr "Ամերիկա/Հյուսիսային_Դակոտա/Սենթր"
 
 #. /Translators: Comment for Timezone America/North_Dakota/Center
 #: src/Translations.vala:1147
 msgid "Central - ND (Oliver)"
-msgstr ""
+msgstr "Կենտրոնական - ND (Օլիվեր)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1149
 msgid "America/North_Dakota/New_Salem"
-msgstr ""
+msgstr "Ամերիկա/Հյուսիսային_Դակոտա/Նյու_Սալեմ"
 
 #. /Translators: Comment for Timezone America/North_Dakota/New_Salem
 #: src/Translations.vala:1151
 msgid "Central - ND (Morton rural)"
-msgstr ""
+msgstr "Կենտրոնական - ND (Մորթոնի գյուղական շրջան)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1153
 msgid "America/North_Dakota/Beulah"
-msgstr ""
+msgstr "Ամերիկա/Հյուսիսային_Դակոտա/Բոյլա"
 
 #. /Translators: Comment for Timezone America/North_Dakota/Beulah
 #: src/Translations.vala:1155
 msgid "Central - ND (Mercer)"
-msgstr ""
+msgstr "Կենտրոնական - ND (Մերսեր)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1157
 msgid "America/Denver"
-msgstr ""
+msgstr "Ամերիկա/Դենվեր"
 
 #. /Translators: Comment for Timezone America/Denver
 #: src/Translations.vala:1159
 msgid "Mountain (most areas)"
-msgstr ""
+msgstr "Լեռնային (տարածքի մեծ մասը)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1161
 msgid "America/Boise"
-msgstr ""
+msgstr "Ամերիկա/Բոյսե"
 
 #. /Translators: Comment for Timezone America/Boise
 #: src/Translations.vala:1163
 msgid "Mountain - ID (south), OR (east)"
-msgstr ""
+msgstr "Լեռնային - ID (հարավ), OR (արևելք)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1165
 msgid "America/Phoenix"
-msgstr ""
+msgstr "Ամերիկա/Ֆինիքս"
 
 #. /Translators: Comment for Timezone America/Phoenix
 #: src/Translations.vala:1167
 msgid "MST - AZ (except Navajo)"
-msgstr ""
+msgstr "MST - AZ (բացի Նավախոյից)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1169
 msgid "America/Los_Angeles"
-msgstr ""
+msgstr "Ամերիկա/Լոս_Անջելես"
 
 #. /Translators: Comment for Timezone America/Los_Angeles
 #: src/Translations.vala:1171
 msgid "Pacific"
-msgstr ""
+msgstr "Խաղաղօվկիանոսյան"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1173
 msgid "America/Anchorage"
-msgstr ""
+msgstr "Ամերիկա/Անքորիջ"
 
 #. /Translators: Comment for Timezone America/Anchorage
 #: src/Translations.vala:1175
 msgid "Alaska (most areas)"
-msgstr ""
+msgstr "Ալյասկա (տարածքի մեծ մասը)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1177
 msgid "America/Juneau"
-msgstr ""
+msgstr "Ամերիկա/Ջունո"
 
 #. /Translators: Comment for Timezone America/Juneau
 #: src/Translations.vala:1179
 msgid "Alaska - Juneau area"
-msgstr ""
+msgstr "Ալյասկա - Ջունոյի շրջան"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1181
 msgid "America/Sitka"
-msgstr ""
+msgstr "Ամերիկա/Սիտկա"
 
 #. /Translators: Comment for Timezone America/Sitka
 #: src/Translations.vala:1183
 msgid "Alaska - Sitka area"
-msgstr ""
+msgstr "Ալյասկա - Սիտկայի շրջան"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1185
 msgid "America/Metlakatla"
-msgstr ""
+msgstr "Ամերիկա/Մետլակատլա"
 
 #. /Translators: Comment for Timezone America/Metlakatla
 #: src/Translations.vala:1187
 msgid "Alaska - Annette Island"
-msgstr ""
+msgstr "Ալյասկա - Անետ կղզի"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1189
 msgid "America/Yakutat"
-msgstr ""
+msgstr "Ամերիկա/Յակուտատ"
 
 #. /Translators: Comment for Timezone America/Yakutat
 #: src/Translations.vala:1191
 msgid "Alaska - Yakutat"
-msgstr ""
+msgstr "Ալյասկա - Յակուտատ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1193
 msgid "America/Nome"
-msgstr ""
+msgstr "Ամերիկա/Նոմ"
 
 #. /Translators: Comment for Timezone America/Nome
 #: src/Translations.vala:1195
 msgid "Alaska (west)"
-msgstr ""
+msgstr "Ալյասկա (արևմուտք)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1197
 msgid "America/Adak"
-msgstr ""
+msgstr "Ամերիկա/Ադակ_կղզի"
 
 #. /Translators: Comment for Timezone America/Adak
 #: src/Translations.vala:1199
 msgid "Alaska - western Aleutians"
-msgstr ""
+msgstr "Ալյասկա - Ալեության կղզիների արևմուտք"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1201
 msgid "Pacific/Honolulu"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Հոնոլուլու"
 
 #. /Translators: Comment for Timezone Pacific/Honolulu
 #: src/Translations.vala:1203
 msgid "Hawaii"
-msgstr ""
+msgstr "Հավայիներ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1205
 msgid "America/Montevideo"
-msgstr ""
+msgstr "Ամերիկա/Մոնտեվիդեո"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1207
 msgid "Asia/Samarkand"
-msgstr ""
+msgstr "Ասիա/Սամարղանդ"
 
 #. /Translators: Comment for Timezone Asia/Samarkand
 #: src/Translations.vala:1209
 msgid "Uzbekistan (west)"
-msgstr ""
+msgstr "Ուզբեկստան (արևմուտք)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1211
 msgid "Asia/Tashkent"
-msgstr ""
+msgstr "Ասիա/Տաշքենդ"
 
 #. /Translators: Comment for Timezone Asia/Tashkent
 #: src/Translations.vala:1213
 msgid "Uzbekistan (east)"
-msgstr ""
+msgstr "Ուզբեկստան (արևելք)"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1215
 msgid "Europe/Vatican"
-msgstr ""
+msgstr "Եվրոպա/Վատիկան"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1217
 msgid "America/St_Vincent"
-msgstr ""
+msgstr "Ամերիկա/Սենթ_Վինսենթ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1219
 msgid "America/Caracas"
-msgstr ""
+msgstr "Ամերիկա/Կարակաս"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1221
 msgid "America/Tortola"
-msgstr ""
+msgstr "Ամերիկա/Թորթոլա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1223
 msgid "America/St_Thomas"
-msgstr ""
+msgstr "Ամերիկա/Սենթ_Թոմաս"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1225
 msgid "Asia/Ho_Chi_Minh"
-msgstr ""
+msgstr "Ասիա/Հոշիմին"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1227
 msgid "Pacific/Efate"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Էֆատե"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1229
 msgid "Pacific/Wallis"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Ուոլիս"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1231
 msgid "Pacific/Apia"
-msgstr ""
+msgstr "Խաղաղ_օվկիանոս/Ապիա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1233
 msgid "Asia/Aden"
-msgstr ""
+msgstr "Ասիա/Ադեն"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1235
 msgid "Indian/Mayotte"
-msgstr ""
+msgstr "Հնդկական_օվկիանոս/Մայոթ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1237
 msgid "Africa/Johannesburg"
-msgstr ""
+msgstr "Աֆրիկա/Յոհանեսբուրգ"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1239
 msgid "Africa/Lusaka"
-msgstr ""
+msgstr "Աֆրիկա/Լուսակա"
 
 #. /Translators: Secondary "/" and all "_" will be replaced by ", " and " ".
 #: src/Translations.vala:1241
 msgid "Africa/Harare"
-msgstr ""
+msgstr "Աֆրիկա/Հարարե"
 
 #. TRANSLATORS: The first "%s" represents the timezone name
 #. and the second "%s" represents the offset from UTC.
@@ -3197,19 +3201,19 @@ msgstr ""
 #: src/Widgets/TimeZoneGrid.vala:144
 #, c-format
 msgid "%s (%s)"
-msgstr ""
+msgstr "%s (%s)"
 
 #: src/Widgets/TimeZoneGrid.vala:159
 msgid "UTC"
-msgstr ""
+msgstr "UTC"
 
 #: src/Widgets/TimeZoneGrid.vala:166
 #, c-format
 msgid "UTC +%i:%02i"
-msgstr ""
+msgstr "UTC +%i:%02i"
 
 #. Make sure we use typographical minus
 #: src/Widgets/TimeZoneGrid.vala:170
 #, c-format
 msgid "UTC −%i:%02i"
-msgstr ""
+msgstr "UTC −%i:%02i"
