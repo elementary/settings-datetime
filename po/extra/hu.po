@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-02 04:57+0000\n"
+"POT-Creation-Date: 2026-12-07 20:22+0000\n"
 "PO-Revision-Date: 2024-06-19 02:57+0000\n"
 "Last-Translator: TomiOhl <ohlslager.tom@gmail.com>\n"
 "Language-Team: Hungarian <https://l10n.elementary.io/projects/switchboard/"
@@ -33,32 +33,37 @@ msgstr "Dátum, idő és az időzóna beállítása"
 msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
-#: data/datetime.metainfo.xml.in:34 data/datetime.metainfo.xml.in:47
-#: data/datetime.metainfo.xml.in:60 data/datetime.metainfo.xml.in:77
+#: data/datetime.metainfo.xml.in:34 data/datetime.metainfo.xml.in:44
+#: data/datetime.metainfo.xml.in:57 data/datetime.metainfo.xml.in:70
+#: data/datetime.metainfo.xml.in:87
 msgid "Minor updates"
 msgstr "Kisebb frissítések"
 
-#: data/datetime.metainfo.xml.in:36 data/datetime.metainfo.xml.in:50
-#: data/datetime.metainfo.xml.in:64 data/datetime.metainfo.xml.in:71
-#: data/datetime.metainfo.xml.in:80
+#: data/datetime.metainfo.xml.in:36
+msgid "Animate location icon"
+msgstr ""
+
+#: data/datetime.metainfo.xml.in:37 data/datetime.metainfo.xml.in:46
+#: data/datetime.metainfo.xml.in:60 data/datetime.metainfo.xml.in:74
+#: data/datetime.metainfo.xml.in:81 data/datetime.metainfo.xml.in:90
 msgid "Updated translations"
 msgstr "Frissített fordítások"
 
-#: data/datetime.metainfo.xml.in:49
+#: data/datetime.metainfo.xml.in:59
 msgid "Improved screen reader support"
 msgstr "Javított képernyőolvasó-támogatás"
 
-#: data/datetime.metainfo.xml.in:62
+#: data/datetime.metainfo.xml.in:72
 msgid "Move timezone popover contents to the main view"
 msgstr "Az időzóna-választó tartalmának a fő nézetbe helyezése"
 
-#: data/datetime.metainfo.xml.in:63
+#: data/datetime.metainfo.xml.in:73
 msgid "Add options to show or hide the date, weekday, and seconds in the clock"
 msgstr ""
 "Beállítások az óránál lévő dátum, nap és másodperc megjelenítéséhez és "
 "elrejtéséhez"
 
-#: data/datetime.metainfo.xml.in:79
+#: data/datetime.metainfo.xml.in:89
 msgid "Fix potential freeze when changing settings from multiple panes"
 msgstr ""
 "Lehetséges fagyás javítása a többféle helyről való beállítások "

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-02 04:57+0000\n"
+"POT-Creation-Date: 2026-12-07 20:22+0000\n"
 "PO-Revision-Date: 2026-06-30 01:56+0000\n"
 "Last-Translator: Italo Felipe Capasso Ballesteros <italo@gp-mail.com>\n"
 "Language-Team: Spanish <https://l10n.elementaryos.org/projects/settings/"
@@ -31,34 +31,39 @@ msgstr "Configure la fecha y la hora y seleccione el huso horario"
 msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
-#: data/datetime.metainfo.xml.in:34 data/datetime.metainfo.xml.in:47
-#: data/datetime.metainfo.xml.in:60 data/datetime.metainfo.xml.in:77
+#: data/datetime.metainfo.xml.in:34 data/datetime.metainfo.xml.in:44
+#: data/datetime.metainfo.xml.in:57 data/datetime.metainfo.xml.in:70
+#: data/datetime.metainfo.xml.in:87
 msgid "Minor updates"
 msgstr "Actualizaciones menores"
 
-#: data/datetime.metainfo.xml.in:36 data/datetime.metainfo.xml.in:50
-#: data/datetime.metainfo.xml.in:64 data/datetime.metainfo.xml.in:71
-#: data/datetime.metainfo.xml.in:80
+#: data/datetime.metainfo.xml.in:36
+msgid "Animate location icon"
+msgstr ""
+
+#: data/datetime.metainfo.xml.in:37 data/datetime.metainfo.xml.in:46
+#: data/datetime.metainfo.xml.in:60 data/datetime.metainfo.xml.in:74
+#: data/datetime.metainfo.xml.in:81 data/datetime.metainfo.xml.in:90
 msgid "Updated translations"
 msgstr "Traducciones actualizadas"
 
-#: data/datetime.metainfo.xml.in:49
+#: data/datetime.metainfo.xml.in:59
 msgid "Improved screen reader support"
 msgstr "Se mejoró el soporte para lectores de pantalla"
 
-#: data/datetime.metainfo.xml.in:62
+#: data/datetime.metainfo.xml.in:72
 msgid "Move timezone popover contents to the main view"
 msgstr ""
 "Se ha trasladado el contenido del mensaje emergente del huso horario a la "
 "vista principal"
 
-#: data/datetime.metainfo.xml.in:63
+#: data/datetime.metainfo.xml.in:73
 msgid "Add options to show or hide the date, weekday, and seconds in the clock"
 msgstr ""
 "Se agregaron opciones para mostrar u ocultar la fecha, el día de la semana y "
 "los segundos en el reloj"
 
-#: data/datetime.metainfo.xml.in:79
+#: data/datetime.metainfo.xml.in:89
 msgid "Fix potential freeze when changing settings from multiple panes"
 msgstr ""
 "Se corrigió un posible bloqueo al modificar opciones de diversos paneles"
