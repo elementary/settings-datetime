@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: switchboard-plug-power\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-02 04:57+0000\n"
+"POT-Creation-Date: 2026-12-07 20:22+0000\n"
 "PO-Revision-Date: 2026-01-22 21:55+0000\n"
 "Last-Translator: Jernej Virag <jernej@virag.si>\n"
 "Language-Team: Slovenian <https://l10n.elementaryos.org/projects/settings/"
@@ -20,7 +20,7 @@ msgstr ""
 "X-Generator: Weblate 5.11.4\n"
 "X-Launchpad-Export-Date: 2017-01-12 06:05+0000\n"
 
-#: src/MainView.vala:34 src/MainView.vala:98 src/Plug.vala:32
+#: src/MainView.vala:34 src/MainView.vala:96 src/Plug.vala:32
 msgid "Date & Time"
 msgstr "Datum in čas"
 
@@ -44,39 +44,39 @@ msgstr "24 urna"
 msgid "Time Zone"
 msgstr "Časovni pas"
 
-#: src/MainView.vala:67
+#: src/MainView.vala:65
 msgid "Based on location"
 msgstr "Glede na lokacijo"
 
-#: src/MainView.vala:71
+#: src/MainView.vala:69
 msgid "Automatically updates the time zone when activated"
 msgstr "Samodejno posodobi časovni pas"
 
-#: src/MainView.vala:100
+#: src/MainView.vala:98
 msgid "Set automatically"
 msgstr "Samodejno"
 
-#: src/MainView.vala:123 src/Plug.vala:72
+#: src/MainView.vala:121 src/Plug.vala:72
 msgid "Show Week Numbers"
 msgstr "Prikaži številke tedna"
 
-#: src/MainView.vala:126
+#: src/MainView.vala:124
 msgid "e.g. in Calendar and the Date &amp; Time Panel indicator"
 msgstr "npr. v koledarju in indikatorju datuma in časa"
 
-#: src/MainView.vala:133
+#: src/MainView.vala:131
 msgid "Show in Panel:"
 msgstr "Prikaži v vrhnji plošči:"
 
-#: src/MainView.vala:137
+#: src/MainView.vala:135
 msgid "Date"
 msgstr "Datum"
 
-#: src/MainView.vala:138
+#: src/MainView.vala:136
 msgid "Day of the week"
 msgstr "Dan v tednu"
 
-#: src/MainView.vala:139
+#: src/MainView.vala:137
 msgid "Seconds"
 msgstr "Sekunde"
 

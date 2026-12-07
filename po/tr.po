@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: maya\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-02 04:57+0000\n"
+"POT-Creation-Date: 2026-12-07 20:22+0000\n"
 "PO-Revision-Date: 2026-06-30 01:56+0000\n"
 "Last-Translator: Automatic translation add-on <noreply-addon-"
 "autotranslate@weblate.org>\n"
@@ -21,7 +21,7 @@ msgstr ""
 "X-Generator: Weblate 2026.5\n"
 "X-Launchpad-Export-Date: 2017-02-19 05:56+0000\n"
 
-#: src/MainView.vala:34 src/MainView.vala:98 src/Plug.vala:32
+#: src/MainView.vala:34 src/MainView.vala:96 src/Plug.vala:32
 msgid "Date & Time"
 msgstr "Tarih ve Saat"
 
@@ -45,45 +45,45 @@ msgstr "24 saat"
 msgid "Time Zone"
 msgstr "Saat Dilimi"
 
-#: src/MainView.vala:67
+#: src/MainView.vala:65
 #, fuzzy
 #| msgid "Based on location:"
 msgid "Based on location"
 msgstr "Konuma göre:"
 
-#: src/MainView.vala:71
+#: src/MainView.vala:69
 msgid "Automatically updates the time zone when activated"
 msgstr "Etkinleştirildiğinde saat dilimini otomatik olarak günceller"
 
-#: src/MainView.vala:100
+#: src/MainView.vala:98
 msgid "Set automatically"
 msgstr ""
 
-#: src/MainView.vala:123 src/Plug.vala:72
+#: src/MainView.vala:121 src/Plug.vala:72
 #, fuzzy
 #| msgid "Show week numbers"
 msgid "Show Week Numbers"
 msgstr "Hafta numaralarını göster"
 
-#: src/MainView.vala:126
+#: src/MainView.vala:124
 #, fuzzy
 #| msgid "e.g. in Calendar and the Date & Time Panel indicator"
 msgid "e.g. in Calendar and the Date &amp; Time Panel indicator"
 msgstr "örn. Takvim ve Tarih ve Saat Panel göstergesi"
 
-#: src/MainView.vala:133
+#: src/MainView.vala:131
 msgid "Show in Panel:"
 msgstr "Panelde göster:"
 
-#: src/MainView.vala:137
+#: src/MainView.vala:135
 msgid "Date"
 msgstr "Tarih"
 
-#: src/MainView.vala:138
+#: src/MainView.vala:136
 msgid "Day of the week"
 msgstr "Haftanın günü"
 
-#: src/MainView.vala:139
+#: src/MainView.vala:137
 msgid "Seconds"
 msgstr "Saniye"
 

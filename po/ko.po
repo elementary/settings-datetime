@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: switchboard-plug-power\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-02 04:57+0000\n"
+"POT-Creation-Date: 2026-12-07 20:22+0000\n"
 "PO-Revision-Date: 2024-08-06 22:22+0000\n"
 "Last-Translator: anonymous <noreply@weblate.org>\n"
 "Language-Team: Korean <https://l10n.elementary.io/projects/switchboard/"
@@ -20,7 +20,7 @@ msgstr ""
 "X-Generator: Weblate 5.6.2\n"
 "X-Launchpad-Export-Date: 2017-01-12 06:04+0000\n"
 
-#: src/MainView.vala:34 src/MainView.vala:98 src/Plug.vala:32
+#: src/MainView.vala:34 src/MainView.vala:96 src/Plug.vala:32
 msgid "Date & Time"
 msgstr "날짜와 시간"
 
@@ -44,45 +44,45 @@ msgstr "24 시간"
 msgid "Time Zone"
 msgstr "시간대"
 
-#: src/MainView.vala:67
+#: src/MainView.vala:65
 #, fuzzy
 #| msgid "Based on location:"
 msgid "Based on location"
 msgstr "위치 기반:"
 
-#: src/MainView.vala:71
+#: src/MainView.vala:69
 msgid "Automatically updates the time zone when activated"
 msgstr "활성화되면 시간대를 자동으로 업데이트합니다"
 
-#: src/MainView.vala:100
+#: src/MainView.vala:98
 msgid "Set automatically"
 msgstr ""
 
-#: src/MainView.vala:123 src/Plug.vala:72
+#: src/MainView.vala:121 src/Plug.vala:72
 #, fuzzy
 #| msgid "Show week numbers"
 msgid "Show Week Numbers"
 msgstr "주별 번호 표시"
 
-#: src/MainView.vala:126
+#: src/MainView.vala:124
 #, fuzzy
 #| msgid "e.g. in Calendar and the Date & Time Panel indicator"
 msgid "e.g. in Calendar and the Date &amp; Time Panel indicator"
 msgstr "예) 달력, 날짜 및 시간 패널 인디케이터"
 
-#: src/MainView.vala:133
+#: src/MainView.vala:131
 msgid "Show in Panel:"
 msgstr "패널에 표시:"
 
-#: src/MainView.vala:137
+#: src/MainView.vala:135
 msgid "Date"
 msgstr "날짜"
 
-#: src/MainView.vala:138
+#: src/MainView.vala:136
 msgid "Day of the week"
 msgstr "요일"
 
-#: src/MainView.vala:139
+#: src/MainView.vala:137
 msgid "Seconds"
 msgstr "초"
 
