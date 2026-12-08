@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-07 20:22+0000\n"
-"PO-Revision-Date: 2026-07-13 05:00+0000\n"
+"PO-Revision-Date: 2026-12-09 09:04+0000\n"
 "Last-Translator: кубик круглый <megarainbow29@gmail.com>\n"
 "Language-Team: Russian <https://l10n.elementaryos.org/projects/settings/"
 "datetime-extra/ru/>\n"
@@ -40,7 +40,7 @@ msgstr "Незначительные обновления"
 
 #: data/datetime.metainfo.xml.in:36
 msgid "Animate location icon"
-msgstr ""
+msgstr "Анимация значка местоположения"
 
 #: data/datetime.metainfo.xml.in:37 data/datetime.metainfo.xml.in:46
 #: data/datetime.metainfo.xml.in:60 data/datetime.metainfo.xml.in:74
