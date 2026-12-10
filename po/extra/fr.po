@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-02 04:57+0000\n"
+"POT-Creation-Date: 2026-12-07 20:22+0000\n"
 "PO-Revision-Date: 2025-02-07 17:16+0000\n"
 "Last-Translator: Nathan <bonnemainsnathan@gmail.com>\n"
 "Language-Team: French <https://l10n.elementary.io/projects/switchboard/"
@@ -33,34 +33,39 @@ msgstr "Configurer la date, l'heure et sélectionner le fuseau horaire"
 msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
-#: data/datetime.metainfo.xml.in:34 data/datetime.metainfo.xml.in:47
-#: data/datetime.metainfo.xml.in:60 data/datetime.metainfo.xml.in:77
+#: data/datetime.metainfo.xml.in:34 data/datetime.metainfo.xml.in:44
+#: data/datetime.metainfo.xml.in:57 data/datetime.metainfo.xml.in:70
+#: data/datetime.metainfo.xml.in:87
 msgid "Minor updates"
 msgstr "Mises à jour mineures"
 
-#: data/datetime.metainfo.xml.in:36 data/datetime.metainfo.xml.in:50
-#: data/datetime.metainfo.xml.in:64 data/datetime.metainfo.xml.in:71
-#: data/datetime.metainfo.xml.in:80
+#: data/datetime.metainfo.xml.in:36
+msgid "Animate location icon"
+msgstr ""
+
+#: data/datetime.metainfo.xml.in:37 data/datetime.metainfo.xml.in:46
+#: data/datetime.metainfo.xml.in:60 data/datetime.metainfo.xml.in:74
+#: data/datetime.metainfo.xml.in:81 data/datetime.metainfo.xml.in:90
 msgid "Updated translations"
 msgstr "Mise à jour des traductions"
 
-#: data/datetime.metainfo.xml.in:49
+#: data/datetime.metainfo.xml.in:59
 msgid "Improved screen reader support"
 msgstr "Amélioration de la prise en charge des lecteurs d'écran"
 
-#: data/datetime.metainfo.xml.in:62
+#: data/datetime.metainfo.xml.in:72
 msgid "Move timezone popover contents to the main view"
 msgstr ""
 "Déplacement du contenu de la fenêtre flottante du fuseau horaire vers la vue "
 "principale"
 
-#: data/datetime.metainfo.xml.in:63
+#: data/datetime.metainfo.xml.in:73
 msgid "Add options to show or hide the date, weekday, and seconds in the clock"
 msgstr ""
 "Ajout d'options pour afficher ou masquer la date, le jour de la semaine et "
 "les secondes dans l'horloge"
 
-#: data/datetime.metainfo.xml.in:79
+#: data/datetime.metainfo.xml.in:89
 msgid "Fix potential freeze when changing settings from multiple panes"
 msgstr ""
 "Correction d'un blocage potentiel lors de la modification de paramètre "

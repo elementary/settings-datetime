@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: switchboard-plug-power\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-02 04:57+0000\n"
+"POT-Creation-Date: 2026-12-07 20:22+0000\n"
 "PO-Revision-Date: 2024-08-06 22:22+0000\n"
 "Last-Translator: anonymous <noreply@weblate.org>\n"
 "Language-Team: Czech <https://l10n.elementary.io/projects/switchboard/"
@@ -20,7 +20,7 @@ msgstr ""
 "X-Generator: Weblate 5.6.2\n"
 "X-Launchpad-Export-Date: 2017-01-12 06:04+0000\n"
 
-#: src/MainView.vala:34 src/MainView.vala:98 src/Plug.vala:32
+#: src/MainView.vala:34 src/MainView.vala:96 src/Plug.vala:32
 msgid "Date & Time"
 msgstr "Datum a čas"
 
@@ -44,45 +44,45 @@ msgstr "24 hodinový"
 msgid "Time Zone"
 msgstr "Časové pásmo"
 
-#: src/MainView.vala:67
+#: src/MainView.vala:65
 #, fuzzy
 #| msgid "Based on location:"
 msgid "Based on location"
 msgstr "V závislosti na umístění:"
 
-#: src/MainView.vala:71
+#: src/MainView.vala:69
 msgid "Automatically updates the time zone when activated"
 msgstr "Automaticky aktualizovat časové pásmo když je aktivováno"
 
-#: src/MainView.vala:100
+#: src/MainView.vala:98
 msgid "Set automatically"
 msgstr ""
 
-#: src/MainView.vala:123 src/Plug.vala:72
+#: src/MainView.vala:121 src/Plug.vala:72
 #, fuzzy
 #| msgid "Show week numbers"
 msgid "Show Week Numbers"
 msgstr "Zobrazit čísla týdnů"
 
-#: src/MainView.vala:126
+#: src/MainView.vala:124
 #, fuzzy
 #| msgid "e.g. in Calendar and the Date & Time Panel indicator"
 msgid "e.g. in Calendar and the Date &amp; Time Panel indicator"
 msgstr "např. v indikátoru Kalendář a Datum a čas"
 
-#: src/MainView.vala:133
+#: src/MainView.vala:131
 msgid "Show in Panel:"
 msgstr "Zobrazit na panelu:"
 
-#: src/MainView.vala:137
+#: src/MainView.vala:135
 msgid "Date"
 msgstr "Datum"
 
-#: src/MainView.vala:138
+#: src/MainView.vala:136
 msgid "Day of the week"
 msgstr "Den v týdnu"
 
-#: src/MainView.vala:139
+#: src/MainView.vala:137
 msgid "Seconds"
 msgstr "Sekund"
 

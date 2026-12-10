@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: maya\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-02 04:57+0000\n"
+"POT-Creation-Date: 2026-12-07 20:22+0000\n"
 "PO-Revision-Date: 2024-10-11 13:16+0000\n"
 "Last-Translator: Uwe S <saabisto@gmx.de>\n"
 "Language-Team: German <https://l10n.elementary.io/projects/switchboard/"
@@ -21,7 +21,7 @@ msgstr ""
 "X-Generator: Weblate 5.6.2\n"
 "X-Launchpad-Export-Date: 2017-01-12 06:04+0000\n"
 
-#: src/MainView.vala:34 src/MainView.vala:98 src/Plug.vala:32
+#: src/MainView.vala:34 src/MainView.vala:96 src/Plug.vala:32
 msgid "Date & Time"
 msgstr "Datum & Uhrzeit"
 
@@ -45,41 +45,41 @@ msgstr "24-Stunden-System"
 msgid "Time Zone"
 msgstr "Zeitzone"
 
-#: src/MainView.vala:67
+#: src/MainView.vala:65
 msgid "Based on location"
 msgstr "Basierend auf dem Standort"
 
-#: src/MainView.vala:71
+#: src/MainView.vala:69
 msgid "Automatically updates the time zone when activated"
 msgstr "Wenn eingeschaltet, wird die Zeitzone automatisch aktualisiert"
 
-#: src/MainView.vala:100
+#: src/MainView.vala:98
 msgid "Set automatically"
 msgstr "Automatisch einstellen"
 
-#: src/MainView.vala:123 src/Plug.vala:72
+#: src/MainView.vala:121 src/Plug.vala:72
 msgid "Show Week Numbers"
 msgstr "Kalenderwochen anzeigen"
 
-#: src/MainView.vala:126
+#: src/MainView.vala:124
 msgid "e.g. in Calendar and the Date &amp; Time Panel indicator"
 msgstr ""
 "Beispielsweise im Kalender oder innerhalb des Indikators »Datum &amp; "
 "Uhrzeit«"
 
-#: src/MainView.vala:133
+#: src/MainView.vala:131
 msgid "Show in Panel:"
 msgstr "In der Leiste anzeigen:"
 
-#: src/MainView.vala:137
+#: src/MainView.vala:135
 msgid "Date"
 msgstr "Datum"
 
-#: src/MainView.vala:138
+#: src/MainView.vala:136
 msgid "Day of the week"
 msgstr "Wochentag"
 
-#: src/MainView.vala:139
+#: src/MainView.vala:137
 msgid "Seconds"
 msgstr "Sekunden"
 
