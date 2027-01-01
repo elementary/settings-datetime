@@ -2,7 +2,7 @@ Source: io.elementary.settings.datetime
 Section: x11
 Priority: optional
 Maintainer: elementary <builds@elementary.io>
-Build-Depends: debhelper (>= 10.5.1),
+Build-Depends: debhelper-compat (= 13),
                gettext,
                libadwaita-1-dev (>= 1.4.0),
                libgranite-7-dev,
