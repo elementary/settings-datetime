@@ -16,7 +16,7 @@ Homepage: https://github.com/elementary/settings-datetime
 Package: io.elementary.settings.datetime
 Architecture: any
 Depends: ${misc:Depends}, ${shlibs:Depends}
-Recommends: elementary-default-settings (>= 5.2), wingpanel-indicator-datetime
+Recommends: elementary-default-settings (>= 5.2), io.elementary.panel.datetime
 Enhances: io.elementary.settings
 Description: Date & Time plug for Switchboard
  This plug configures system time and date.
